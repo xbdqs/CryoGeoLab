@@ -1,0 +1,5 @@
+dataset,file,doi,repository_md5,local_md5,match,license_status
+D001,SFCCData.csv,10.5281/zenodo.5592825,b0288a7ea3399730c6a2233692dc696c,b0288a7ea3399730c6a2233692dc696c,true,not_verified
+D001,SFCCMetadata.csv,10.5281/zenodo.5592825,44d005e71c189a390566f26c06ffc833,44d005e71c189a390566f26c06ffc833,true,not_verified
+D012,data.xlsx,10.5281/zenodo.22205885,3a1813116a851daf6ee19dd268b7f492,3a1813116a851daf6ee19dd268b7f492,true,not_verified
+D012,sfcc_public_demo_with_notice.py,10.5281/zenodo.22205885,592f3b9ec35b593a62d25c099e6e2484,592f3b9ec35b593a62d25c099e6e2484,true,not_verified

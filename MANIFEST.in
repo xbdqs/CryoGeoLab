@@ -1,0 +1,8 @@
+include README.md DATA_SOURCES.md CHANGELOG.md requirements.txt requirements-tested.txt SOURCE_SHA256SUMS.txt
+recursive-include docs *.md *.csv
+recursive-include examples *.json
+recursive-include examples_rc2 *.json
+recursive-include tests *.py
+recursive-include benchmarks *.md *.csv *.json
+recursive-include results/v040 *.md *.csv
+recursive-include scripts *.py

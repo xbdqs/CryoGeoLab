@@ -1,0 +1,8 @@
+{
+  "cases": 10,
+  "snapshots": 30,
+  "water_residual_m2": 1.3834614877306084e-13,
+  "heat_residual_J_m": 5.2335322834551334e-05,
+  "water_ledger_diff_m2": 3.0899761915836876e-18,
+  "heat_ledger_diff_J_m": 1.8299033399671316e-09
+}

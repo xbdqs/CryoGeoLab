@@ -1,0 +1,1386 @@
+test_id,loading_step_number,sigma_v,deformation,strain,void_ratio,prim_source,source_id,data_quality_flag,reported_test_result_type,soil_group,gravimetric_wc_init,frozen_bulk_density_rep,mass_fraction_of_fines_in_soil,LL,IP,direct_origin
+CEN-001,1,25.0,39.15,34.2,0.242,CEN,CEN_2020c,2,delta_h-sigma_v,Coarse-grained,28.86,1809.4,35.48,22.347,6.554,True
+CEN-001,2,50.0,42.38,37.0,0.189,CEN,CEN_2020c,2,delta_h-sigma_v,Coarse-grained,28.86,1809.4,35.48,22.347,6.554,True
+CEN-001,3,100.0,45.16,39.4,0.144,CEN,CEN_2020c,2,delta_h-sigma_v,Coarse-grained,28.86,1809.4,35.48,22.347,6.554,True
+CEN-003,1,25.0,16.72,13.7,0.57,CEN,CEN_2020c,2,delta_h-sigma_v,Coarse-grained,26.1,1836.8,26.71,,,True
+CEN-003,2,50.0,19.8,16.2,0.525,CEN,CEN_2020c,2,delta_h-sigma_v,Coarse-grained,26.1,1836.8,26.71,,,True
+CEN-003,3,100.0,22.58,18.5,0.483,CEN,CEN_2020c,2,delta_h-sigma_v,Coarse-grained,26.1,1836.8,26.71,,,True
+CEN-004,1,25.0,7.77,8.0,0.569,CEN,CEN_2020c,2,delta_h-sigma_v,Coarse-grained,23.31,1916.2,26.7,,,True
+CEN-004,2,50.0,12.17,12.5,0.492,CEN,CEN_2020c,2,delta_h-sigma_v,Coarse-grained,23.31,1916.2,26.7,,,True
+CEN-004,3,100.0,15.69,16.1,0.431,CEN,CEN_2020c,2,delta_h-sigma_v,Coarse-grained,23.31,1916.2,26.7,,,True
+CEN-005,1,25.0,14.45,20.6,0.453,CEN,CEN_2020c,2,delta_h-sigma_v,Fine-grained,25.57,1818.7,74.44,22.576,6.572,True
+CEN-005,2,50.0,15.33,21.9,0.429,CEN,CEN_2020c,2,delta_h-sigma_v,Fine-grained,25.57,1818.7,74.44,22.576,6.572,True
+CEN-005,3,100.0,17.68,25.3,0.367,CEN,CEN_2020c,2,delta_h-sigma_v,Fine-grained,25.57,1818.7,74.44,22.576,6.572,True
+CEN-006,1,25.0,54.69,53.6,0.557,CEN,CEN_2020c,2,delta_h-sigma_v,Fine-grained,73.91,1373.6,63.18,22.132,6.422,True
+CEN-006,2,50.0,55.57,54.4,0.53,CEN,CEN_2020c,2,delta_h-sigma_v,Fine-grained,73.91,1373.6,63.18,22.132,6.422,True
+CEN-006,3,100.0,56.89,55.7,0.486,CEN,CEN_2020c,2,delta_h-sigma_v,Fine-grained,73.91,1373.6,63.18,22.132,6.422,True
+CEN-007,1,25.0,41.49,41.6,0.688,CEN,CEN_2020c,2,delta_h-sigma_v,Fine-grained,56.75,1437.2,66.62,22.661,6.568,True
+CEN-007,2,50.0,42.69,42.8,0.653,CEN,CEN_2020c,2,delta_h-sigma_v,Fine-grained,56.75,1437.2,66.62,22.661,6.568,True
+CEN-007,3,100.0,44.13,44.3,0.61,CEN,CEN_2020c,2,delta_h-sigma_v,Fine-grained,56.75,1437.2,66.62,22.661,6.568,True
+CEN-009,1,25.0,17.0,16.8,0.517,CEN,CEN_2020c,2,delta_h-sigma_v,Fine-grained,26.42,1836.8,62.13,19.256,5.059,True
+CEN-009,2,50.0,18.18,17.9,0.497,CEN,CEN_2020c,2,delta_h-sigma_v,Fine-grained,26.42,1836.8,62.13,19.256,5.059,True
+CEN-009,3,100.0,19.64,19.4,0.47,CEN,CEN_2020c,2,delta_h-sigma_v,Fine-grained,26.42,1836.8,62.13,19.256,5.059,True
+CEN-010,1,25.0,10.85,11.4,0.54,CEN,CEN_2020c,2,delta_h-sigma_v,Fine-grained,25.23,1909.7,69.91,19.711,4.754,True
+CEN-010,2,50.0,11.58,12.2,0.526,CEN,CEN_2020c,2,delta_h-sigma_v,Fine-grained,25.23,1909.7,69.91,19.711,4.754,True
+CEN-010,3,100.0,12.9,13.6,0.501,CEN,CEN_2020c,2,delta_h-sigma_v,Fine-grained,25.23,1909.7,69.91,19.711,4.754,True
+CEN-012,1,25.0,10.56,10.5,0.491,CEN,CEN_2020c,2,delta_h-sigma_v,Coarse-grained,21.41,1931.9,44.7,12.618,2.065,True
+CEN-012,2,50.0,12.32,12.2,0.462,CEN,CEN_2020c,2,delta_h-sigma_v,Coarse-grained,21.41,1931.9,44.7,12.618,2.065,True
+CEN-012,3,100.0,14.22,14.1,0.431,CEN,CEN_2020c,2,delta_h-sigma_v,Coarse-grained,21.41,1931.9,44.7,12.618,2.065,True
+CEN-013,1,25.0,7.33,7.5,0.544,CEN,CEN_2020c,2,delta_h-sigma_v,Fine-grained,20.87,1918.4,53.26,12.395,1.552,True
+CEN-013,2,50.0,10.41,10.7,0.491,CEN,CEN_2020c,2,delta_h-sigma_v,Fine-grained,20.87,1918.4,53.26,12.395,1.552,True
+CEN-013,3,100.0,12.46,12.8,0.456,CEN,CEN_2020c,2,delta_h-sigma_v,Fine-grained,20.87,1918.4,53.26,12.395,1.552,True
+CEN-014,1,25.0,8.36,8.7,0.495,CEN,CEN_2020c,2,delta_h-sigma_v,Fine-grained,19.0,1925.3,50.17,10.542,0.099,True
+CEN-014,2,50.0,10.99,11.4,0.451,CEN,CEN_2020c,2,delta_h-sigma_v,Fine-grained,19.0,1925.3,50.17,10.542,0.099,True
+CEN-014,3,100.0,12.61,13.1,0.423,CEN,CEN_2020c,2,delta_h-sigma_v,Fine-grained,19.0,1925.3,50.17,10.542,0.099,True
+CEN-016,1,25.0,3.22,3.6,0.584,CEN,CEN_2020c,2,delta_h-sigma_v,Fine-grained,20.49,1943.1,55.19,13.71,1.47,True
+CEN-016,2,50.0,5.57,6.3,0.54,CEN,CEN_2020c,2,delta_h-sigma_v,Fine-grained,20.49,1943.1,55.19,13.71,1.47,True
+CEN-016,3,100.0,8.35,9.4,0.489,CEN,CEN_2020c,2,delta_h-sigma_v,Fine-grained,20.49,1943.1,55.19,13.71,1.47,True
+CEN-017,1,25.0,28.74,27.3,0.234,CEN,CEN_2020c,2,delta_h-sigma_v,Fine-grained,20.82,1887.0,56.75,13.465,2.612,True
+CEN-017,2,50.0,33.43,31.7,0.159,CEN,CEN_2020c,2,delta_h-sigma_v,Fine-grained,20.82,1887.0,56.75,13.465,2.612,True
+CEN-017,3,100.0,35.78,33.9,0.122,CEN,CEN_2020c,2,delta_h-sigma_v,Fine-grained,20.82,1887.0,56.75,13.465,2.612,True
+CEN-018,1,25.0,5.42,5.9,0.657,CEN,CEN_2020c,2,delta_h-sigma_v,Fine-grained,23.67,1861.3,56.76,16.299,3.146,True
+CEN-018,2,50.0,7.18,7.8,0.623,CEN,CEN_2020c,2,delta_h-sigma_v,Fine-grained,23.67,1861.3,56.76,16.299,3.146,True
+CEN-018,3,100.0,8.94,9.7,0.59,CEN,CEN_2020c,2,delta_h-sigma_v,Fine-grained,23.67,1861.3,56.76,16.299,3.146,True
+CEN-020,1,25.0,8.65,8.6,0.555,CEN,CEN_2020c,2,delta_h-sigma_v,Coarse-grained,22.86,1913.6,39.74,12.325,2.345,True
+CEN-020,2,50.0,13.19,13.1,0.479,CEN,CEN_2020c,2,delta_h-sigma_v,Coarse-grained,22.86,1913.6,39.74,12.325,2.345,True
+CEN-020,3,100.0,14.95,14.8,0.45,CEN,CEN_2020c,2,delta_h-sigma_v,Coarse-grained,22.86,1913.6,39.74,12.325,2.345,True
+CEN-021,1,25.0,10.99,9.5,0.592,CEN,CEN_2020c,2,delta_h-sigma_v,Coarse-grained,24.33,1873.4,35.68,12.119,1.682,True
+CEN-021,2,50.0,14.66,12.7,0.535,CEN,CEN_2020c,2,delta_h-sigma_v,Coarse-grained,24.33,1873.4,35.68,12.119,1.682,True
+CEN-021,3,100.0,16.71,14.5,0.504,CEN,CEN_2020c,2,delta_h-sigma_v,Coarse-grained,24.33,1873.4,35.68,12.119,1.682,True
+CEN-022,1,25.0,13.78,13.9,0.659,CEN,CEN_2020c,2,delta_h-sigma_v,Coarse-grained,30.81,1799.0,32.46,14.18,3.68,True
+CEN-022,2,50.0,15.84,16.0,0.619,CEN,CEN_2020c,2,delta_h-sigma_v,Coarse-grained,30.81,1799.0,32.46,14.18,3.68,True
+CEN-022,3,100.0,17.45,17.6,0.588,CEN,CEN_2020c,2,delta_h-sigma_v,Coarse-grained,30.81,1799.0,32.46,14.18,3.68,True
+CEN-023,1,25.0,14.22,20.7,0.549,CEN,CEN_2020c,2,delta_h-sigma_v,Coarse-grained,30.38,1768.8,37.75,14.614,2.887,True
+CEN-023,2,50.0,15.69,22.8,0.508,CEN,CEN_2020c,2,delta_h-sigma_v,Coarse-grained,30.38,1768.8,37.75,14.614,2.887,True
+CEN-023,3,100.0,17.3,25.1,0.463,CEN,CEN_2020c,2,delta_h-sigma_v,Coarse-grained,30.38,1768.8,37.75,14.614,2.887,True
+CEN-024,1,25.0,9.09,7.5,0.551,CEN,CEN_2020c,2,delta_h-sigma_v,Coarse-grained,21.56,1921.5,7.22,22.089,10.382,True
+CEN-024,2,50.0,11.58,9.6,0.516,CEN,CEN_2020c,2,delta_h-sigma_v,Coarse-grained,21.56,1921.5,7.22,22.089,10.382,True
+CEN-024,3,100.0,12.61,10.4,0.502,CEN,CEN_2020c,2,delta_h-sigma_v,Coarse-grained,21.56,1921.5,7.22,22.089,10.382,True
+CEN-025,1,25.0,9.83,8.5,0.553,CEN,CEN_2020c,2,delta_h-sigma_v,Coarse-grained,22.52,1913.5,9.68,22.511,,True
+CEN-025,2,50.0,12.47,10.8,0.514,CEN,CEN_2020c,2,delta_h-sigma_v,Coarse-grained,22.52,1913.5,9.68,22.511,,True
+CEN-025,3,100.0,13.05,11.3,0.505,CEN,CEN_2020c,2,delta_h-sigma_v,Coarse-grained,22.52,1913.5,9.68,22.511,,True
+CEN-027,1,25.0,17.01,14.8,0.381,CEN,CEN_2020c,2,delta_h-sigma_v,Coarse-grained,18.47,1936.9,22.47,14.309,0.726,True
+CEN-027,2,50.0,19.65,17.0,0.345,CEN,CEN_2020c,2,delta_h-sigma_v,Coarse-grained,18.47,1936.9,22.47,14.309,0.726,True
+CEN-027,3,100.0,21.7,18.8,0.316,CEN,CEN_2020c,2,delta_h-sigma_v,Coarse-grained,18.47,1936.9,22.47,14.309,0.726,True
+CEN-029,1,25.0,42.08,39.6,1.517,CEN,CEN_2020c,2,delta_h-sigma_v,Fine-grained,92.94,1227.1,60.7,24.811,,True
+CEN-029,2,50.0,43.69,41.1,1.454,CEN,CEN_2020c,2,delta_h-sigma_v,Fine-grained,92.94,1227.1,60.7,24.811,,True
+CEN-029,3,100.0,44.87,42.2,1.408,CEN,CEN_2020c,2,delta_h-sigma_v,Fine-grained,92.94,1227.1,60.7,24.811,,True
+CEN-031,1,25.0,32.4,22.7,0.846,CEN,CEN_2020c,2,delta_h-sigma_v,Coarse-grained,43.69,1594.7,39.2,20.232,,True
+CEN-031,2,50.0,34.6,24.3,0.808,CEN,CEN_2020c,2,delta_h-sigma_v,Coarse-grained,43.69,1594.7,39.2,20.232,,True
+CEN-031,3,100.0,35.77,25.1,0.788,CEN,CEN_2020c,2,delta_h-sigma_v,Coarse-grained,43.69,1594.7,39.2,20.232,,True
+CEN-037,1,25.0,69.79,51.0,0.675,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,59.31,1235.0,15.22,,,True
+CEN-037,2,50.0,72.14,52.7,0.617,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,59.31,1235.0,15.22,,,True
+CEN-037,3,100.0,74.19,54.2,0.566,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,59.31,1235.0,15.22,,,True
+CEN-038,1,25.0,71.0,54.3,0.682,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,83.66,1322.5,7.64,,,True
+CEN-038,2,50.0,72.0,55.1,0.652,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,83.66,1322.5,7.64,,,True
+CEN-038,3,100.0,72.0,55.1,0.652,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,83.66,1322.5,7.64,,,True
+CEN-039,1,25.0,84.0,62.2,0.504,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,95.02,1298.8,6.68,,,True
+CEN-039,2,50.0,85.0,62.9,0.476,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,95.02,1298.8,6.68,,,True
+CEN-039,3,100.0,87.0,64.4,0.417,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,95.02,1298.8,6.68,,,True
+CEN-040,1,25.0,61.14,40.4,1.326,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,94.35,1319.5,11.46,,,True
+CEN-040,2,50.0,62.61,41.4,1.287,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,94.35,1319.5,11.46,,,True
+CEN-040,3,100.0,64.37,42.5,1.244,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,94.35,1319.5,11.46,,,True
+CEN-042,1,25.0,31.82,24.5,0.91,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,46.68,1536.2,2.43,,,True
+CEN-042,2,50.0,33.58,25.8,0.877,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,46.68,1536.2,2.43,,,True
+CEN-042,3,100.0,35.19,27.0,0.847,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,46.68,1536.2,2.43,,,True
+CEN-043,1,25.0,32.85,26.6,0.896,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,49.41,1533.0,8.59,,,True
+CEN-043,2,50.0,34.17,27.6,0.87,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,49.41,1533.0,8.59,,,True
+CEN-043,3,100.0,35.78,28.9,0.836,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,49.41,1533.0,8.59,,,True
+CEN-044,1,25.0,38.42,35.1,1.931,CEN,CEN_2020a,2,delta_h-sigma_v,Fine-grained,110.65,1236.1,70.11,20.579,7.146,True
+CEN-044,2,50.0,40.18,36.7,1.859,CEN,CEN_2020a,2,delta_h-sigma_v,Fine-grained,110.65,1236.1,70.11,20.579,7.146,True
+CEN-044,3,100.0,40.91,37.3,1.832,CEN,CEN_2020a,2,delta_h-sigma_v,Fine-grained,110.65,1236.1,70.11,20.579,7.146,True
+CEN-045,1,25.0,60.85,55.5,0.485,CEN,CEN_2020a,2,delta_h-sigma_v,Fine-grained,73.84,1380.6,56.01,18.11,6.184,True
+CEN-045,2,50.0,62.75,57.2,0.428,CEN,CEN_2020a,2,delta_h-sigma_v,Fine-grained,73.84,1380.6,56.01,18.11,6.184,True
+CEN-045,3,100.0,64.07,58.5,0.385,CEN,CEN_2020a,2,delta_h-sigma_v,Fine-grained,73.84,1380.6,56.01,18.11,6.184,True
+CEN-046,1,25.0,54.25,47.2,0.316,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,48.15,1575.0,21.67,,,True
+CEN-046,2,50.0,55.87,48.6,0.281,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,48.15,1575.0,21.67,,,True
+CEN-046,3,100.0,56.31,49.0,0.271,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,48.15,1575.0,21.67,,,True
+CEN-047,1,25.0,65.4,55.6,0.577,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,83.23,1367.5,48.89,18.397,6.704,True
+CEN-047,2,50.0,68.48,58.2,0.484,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,83.23,1367.5,48.89,18.397,6.704,True
+CEN-047,3,100.0,69.8,59.3,0.445,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,83.23,1367.5,48.89,18.397,6.704,True
+CEN-048,1,25.0,80.79,58.7,0.411,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,77.01,1372.8,33.45,,,True
+CEN-048,2,50.0,84.89,61.7,0.309,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,77.01,1372.8,33.45,,,True
+CEN-048,3,100.0,85.92,62.5,0.281,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,77.01,1372.8,33.45,,,True
+CEN-049,1,25.0,45.46,35.0,0.317,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,35.39,1771.2,38.48,20.276,9.112,True
+CEN-049,2,50.0,47.66,36.7,0.282,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,35.39,1771.2,38.48,20.276,9.112,True
+CEN-049,3,100.0,49.12,37.8,0.26,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,35.39,1771.2,38.48,20.276,9.112,True
+CEN-050,1,25.0,45.31,32.3,0.342,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,34.5,1797.7,39.24,22.283,7.146,True
+CEN-050,2,50.0,47.21,33.7,0.315,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,34.5,1797.7,39.24,22.283,7.146,True
+CEN-050,3,100.0,49.41,35.3,0.283,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,34.5,1797.7,39.24,22.283,7.146,True
+CEN-051,1,25.0,31.96,25.8,0.234,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,23.25,1963.8,39.98,,,True
+CEN-051,2,50.0,34.31,27.7,0.202,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,23.25,1963.8,39.98,,,True
+CEN-051,3,100.0,36.65,29.6,0.171,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,23.25,1963.8,39.98,,,True
+CEN-052,1,25.0,60.99,40.7,0.349,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,41.8,1652.4,21.03,,,True
+CEN-052,2,50.0,62.31,41.5,0.33,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,41.8,1652.4,21.03,,,True
+CEN-052,3,100.0,63.63,42.4,0.31,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,41.8,1652.4,21.03,,,True
+CEN-053,1,25.0,39.0,28.5,0.399,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,29.87,1759.1,5.8,,,True
+CEN-053,2,50.0,40.0,29.2,0.385,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,29.87,1759.1,5.8,,,True
+CEN-053,3,100.0,43.0,31.4,0.342,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,29.87,1759.1,5.8,,,True
+CEN-054,1,25.0,23.75,17.7,0.383,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,23.03,1940.5,3.09,,,True
+CEN-054,2,50.0,25.8,19.3,0.356,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,23.03,1940.5,3.09,,,True
+CEN-054,3,100.0,27.42,20.5,0.336,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,23.03,1940.5,3.09,,,True
+CEN-055,1,25.0,69.06,54.0,0.557,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,75.06,1370.5,11.97,,,True
+CEN-055,2,50.0,72.73,56.9,0.459,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,75.06,1370.5,11.97,,,True
+CEN-055,3,100.0,74.34,58.1,0.418,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,75.06,1370.5,11.97,,,True
+CEN-056,1,25.0,33.43,24.6,0.629,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,36.45,1673.9,6.78,,,True
+CEN-056,2,50.0,36.07,26.6,0.586,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,36.45,1673.9,6.78,,,True
+CEN-056,3,100.0,39.29,28.9,0.536,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,36.45,1673.9,6.78,,,True
+CEN-058,1,25.0,52.0,57.9,0.864,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,111.57,1266.3,16.23,,,True
+CEN-058,2,50.0,54.0,60.1,0.767,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,111.57,1266.3,16.23,,,True
+CEN-058,3,100.0,54.0,60.1,0.767,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,111.57,1266.3,16.23,,,True
+CEN-060,1,25.0,59.67,53.3,0.478,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,69.75,1421.3,19.51,,,True
+CEN-060,2,50.0,61.58,55.0,0.424,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,69.75,1421.3,19.51,,,True
+CEN-060,3,100.0,63.05,56.3,0.383,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,69.75,1421.3,19.51,,,True
+CEN-061,1,25.0,45.0,35.7,0.636,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,50.92,1572.2,4.36,,,True
+CEN-061,2,50.0,45.0,35.7,0.636,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,50.92,1572.2,4.36,,,True
+CEN-061,3,100.0,48.0,38.1,0.575,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,50.92,1572.2,4.36,,,True
+CEN-063,1,25.0,12.75,13.4,1.103,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,37.3,1498.2,7.56,,,True
+CEN-063,2,50.0,15.25,16.1,1.038,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,37.3,1498.2,7.56,,,True
+CEN-063,3,100.0,17.89,18.9,0.97,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,37.3,1498.2,7.56,,,True
+CEN-064,1,25.0,26.25,23.7,0.741,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,41.61,1644.2,6.95,,,True
+CEN-064,2,50.0,28.45,25.6,0.698,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,41.61,1644.2,6.95,,,True
+CEN-064,3,100.0,31.09,28.0,0.643,CEN,CEN_2020a,2,delta_h-sigma_v,Coarse-grained,41.61,1644.2,6.95,,,True
+CEN-065,1,25.0,32.55,26.1,0.562,CEN,CEN_2020b,2,delta_h-sigma_v,Coarse-grained,35.42,1698.0,48.54,20.3,,True
+CEN-065,2,50.0,33.73,27.1,0.541,CEN,CEN_2020b,2,delta_h-sigma_v,Coarse-grained,35.42,1698.0,48.54,20.3,,True
+CEN-065,3,100.0,34.9,28.0,0.522,CEN,CEN_2020b,2,delta_h-sigma_v,Coarse-grained,35.42,1698.0,48.54,20.3,,True
+CEN-066,1,25.0,34.31,24.5,0.665,CEN,CEN_2020b,2,delta_h-sigma_v,Fine-grained,38.67,1666.7,58.9,23.487,,True
+CEN-066,2,50.0,34.46,24.6,0.662,CEN,CEN_2020b,2,delta_h-sigma_v,Fine-grained,38.67,1666.7,58.9,23.487,,True
+CEN-066,3,100.0,35.92,25.6,0.64,CEN,CEN_2020b,2,delta_h-sigma_v,Fine-grained,38.67,1666.7,58.9,23.487,,True
+CEN-067,1,25.0,31.67,22.4,0.575,CEN,CEN_2020b,2,delta_h-sigma_v,Coarse-grained,31.16,1712.7,48.12,22.961,,True
+CEN-067,2,50.0,33.73,23.9,0.544,CEN,CEN_2020b,2,delta_h-sigma_v,Coarse-grained,31.16,1712.7,48.12,22.961,,True
+CEN-067,3,100.0,35.49,25.1,0.52,CEN,CEN_2020b,2,delta_h-sigma_v,Coarse-grained,31.16,1712.7,48.12,22.961,,True
+CEN-068,1,25.0,39.3,28.4,0.499,CEN,CEN_2020b,2,delta_h-sigma_v,Fine-grained,34.9,1707.7,60.37,22.451,,True
+CEN-068,2,50.0,41.06,29.7,0.472,CEN,CEN_2020b,2,delta_h-sigma_v,Fine-grained,34.9,1707.7,60.37,22.451,,True
+CEN-068,3,100.0,42.97,31.1,0.442,CEN,CEN_2020b,2,delta_h-sigma_v,Fine-grained,34.9,1707.7,60.37,22.451,,True
+CEN-069,1,25.0,26.39,19.3,0.609,CEN,CEN_2020b,2,delta_h-sigma_v,Fine-grained,31.26,1744.2,62.5,22.568,7.368,True
+CEN-069,2,50.0,28.3,20.7,0.581,CEN,CEN_2020b,2,delta_h-sigma_v,Fine-grained,31.26,1744.2,62.5,22.568,7.368,True
+CEN-069,3,100.0,30.5,22.3,0.55,CEN,CEN_2020b,2,delta_h-sigma_v,Fine-grained,31.26,1744.2,62.5,22.568,7.368,True
+CEN-070,1,25.0,28.3,19.7,0.533,CEN,CEN_2020b,2,delta_h-sigma_v,Fine-grained,29.41,1796.6,57.48,21.095,,True
+CEN-070,2,50.0,30.35,21.2,0.504,CEN,CEN_2020b,2,delta_h-sigma_v,Fine-grained,29.41,1796.6,57.48,21.095,,True
+CEN-070,3,100.0,32.4,22.6,0.477,CEN,CEN_2020b,2,delta_h-sigma_v,Fine-grained,29.41,1796.6,57.48,21.095,,True
+CEN-071,1,25.0,30.5,23.1,0.466,CEN,CEN_2020b,2,delta_h-sigma_v,Coarse-grained,28.45,1785.1,48.88,20.593,5.393,True
+CEN-071,2,50.0,33.29,25.2,0.426,CEN,CEN_2020b,2,delta_h-sigma_v,Coarse-grained,28.45,1785.1,48.88,20.593,5.393,True
+CEN-071,3,100.0,35.78,27.1,0.39,CEN,CEN_2020b,2,delta_h-sigma_v,Coarse-grained,28.45,1785.1,48.88,20.593,5.393,True
+CEN-072,1,25.0,23.46,16.3,0.503,CEN,CEN_2020b,2,delta_h-sigma_v,Fine-grained,25.52,1852.7,54.1,19.687,,True
+CEN-072,2,50.0,26.69,18.6,0.461,CEN,CEN_2020b,2,delta_h-sigma_v,Fine-grained,25.52,1852.7,54.1,19.687,,True
+CEN-072,3,100.0,29.91,20.8,0.422,CEN,CEN_2020b,2,delta_h-sigma_v,Fine-grained,25.52,1852.7,54.1,19.687,,True
+CEN-073,1,25.0,20.82,14.9,0.58,CEN,CEN_2020b,2,delta_h-sigma_v,Fine-grained,27.39,1818.6,64.0,19.554,,True
+CEN-073,2,50.0,23.61,16.9,0.543,CEN,CEN_2020b,2,delta_h-sigma_v,Fine-grained,27.39,1818.6,64.0,19.554,,True
+CEN-073,3,100.0,26.1,18.6,0.511,CEN,CEN_2020b,2,delta_h-sigma_v,Fine-grained,27.39,1818.6,64.0,19.554,,True
+CEN-074,1,25.0,25.52,18.4,1.06,CEN,CEN_2020b,2,delta_h-sigma_v,Fine-grained,51.87,1594.2,85.17,28.051,11.947,True
+CEN-074,2,50.0,30.5,22.0,0.969,CEN,CEN_2020b,2,delta_h-sigma_v,Fine-grained,51.87,1594.2,85.17,28.051,11.947,True
+CEN-074,3,100.0,33.87,24.5,0.906,CEN,CEN_2020b,2,delta_h-sigma_v,Fine-grained,51.87,1594.2,85.17,28.051,11.947,True
+CEN-075,1,25.0,29.91,20.0,0.466,CEN,CEN_2020b,2,delta_h-sigma_v,Fine-grained,25.38,1812.7,84.94,23.826,7.722,True
+CEN-075,2,50.0,36.95,24.7,0.38,CEN,CEN_2020b,2,delta_h-sigma_v,Fine-grained,25.38,1812.7,84.94,23.826,7.722,True
+CEN-075,3,100.0,40.76,27.2,0.334,CEN,CEN_2020b,2,delta_h-sigma_v,Fine-grained,25.38,1812.7,84.94,23.826,7.722,True
+CEN-076,1,25.0,23.17,16.4,0.543,CEN,CEN_2020b,2,delta_h-sigma_v,Coarse-grained,26.73,1819.3,23.69,21.663,,True
+CEN-076,2,50.0,25.52,18.1,0.512,CEN,CEN_2020b,2,delta_h-sigma_v,Coarse-grained,26.73,1819.3,23.69,21.663,,True
+CEN-076,3,100.0,27.28,19.4,0.488,CEN,CEN_2020b,2,delta_h-sigma_v,Coarse-grained,26.73,1819.3,23.69,21.663,,True
+CEN-077,1,25.0,32.99,25.0,0.669,CEN,CEN_2020b,2,delta_h-sigma_v,Fine-grained,39.38,1660.0,86.69,23.478,,True
+CEN-077,2,50.0,35.34,26.8,0.629,CEN,CEN_2020b,2,delta_h-sigma_v,Fine-grained,39.38,1660.0,86.69,23.478,,True
+CEN-077,3,100.0,37.24,28.3,0.595,CEN,CEN_2020b,2,delta_h-sigma_v,Fine-grained,39.38,1660.0,86.69,23.478,,True
+CEN-078,1,25.0,9.97,7.4,0.53,CEN,CEN_2020b,2,delta_h-sigma_v,Coarse-grained,18.85,1905.6,21.58,25.512,,True
+CEN-078,2,50.0,12.75,9.5,0.496,CEN,CEN_2020b,2,delta_h-sigma_v,Coarse-grained,18.85,1905.6,21.58,25.512,,True
+CEN-078,3,100.0,15.25,11.4,0.464,CEN,CEN_2020b,2,delta_h-sigma_v,Coarse-grained,18.85,1905.6,21.58,25.512,,True
+CEN-079,1,25.0,4.25,2.9,0.677,CEN,CEN_2020b,2,delta_h-sigma_v,Coarse-grained,22.84,1884.5,37.33,,,True
+CEN-079,2,50.0,13.64,9.2,0.568,CEN,CEN_2020b,2,delta_h-sigma_v,Coarse-grained,22.84,1884.5,37.33,,,True
+CEN-079,3,100.0,16.13,10.9,0.539,CEN,CEN_2020b,2,delta_h-sigma_v,Coarse-grained,22.84,1884.5,37.33,,,True
+CEN-080,1,25.0,53.08,44.2,0.773,CEN,CEN_2020b,2,delta_h-sigma_v,Fine-grained,67.87,1399.9,50.9,21.392,,True
+CEN-080,2,50.0,54.4,45.3,0.738,CEN,CEN_2020b,2,delta_h-sigma_v,Fine-grained,67.87,1399.9,50.9,21.392,,True
+CEN-080,3,100.0,55.28,46.1,0.713,CEN,CEN_2020b,2,delta_h-sigma_v,Fine-grained,67.87,1399.9,50.9,21.392,,True
+CEN-082,1,25.0,38.42,28.3,0.525,CEN,CEN_2020b,2,delta_h-sigma_v,Fine-grained,33.61,1665.0,65.7,18.755,,True
+CEN-082,2,50.0,41.64,30.6,0.476,CEN,CEN_2020b,2,delta_h-sigma_v,Fine-grained,33.61,1665.0,65.7,18.755,,True
+CEN-082,3,100.0,44.28,32.6,0.433,CEN,CEN_2020b,2,delta_h-sigma_v,Fine-grained,33.61,1665.0,65.7,18.755,,True
+CEN-083,1,25.0,32.7,22.8,0.716,CEN,CEN_2020b,2,delta_h-sigma_v,Fine-grained,36.65,1628.9,73.55,22.858,5.564,True
+CEN-083,2,50.0,38.27,26.6,0.632,CEN,CEN_2020b,2,delta_h-sigma_v,Fine-grained,36.65,1628.9,73.55,22.858,5.564,True
+CEN-083,3,100.0,42.08,29.3,0.572,CEN,CEN_2020b,2,delta_h-sigma_v,Fine-grained,36.65,1628.9,73.55,22.858,5.564,True
+CEN-084,1,25.0,29.76,21.9,0.784,CEN,CEN_2020b,2,delta_h-sigma_v,Fine-grained,41.57,1642.6,73.1,24.828,10.458,True
+CEN-084,2,50.0,33.13,24.4,0.727,CEN,CEN_2020b,2,delta_h-sigma_v,Fine-grained,41.57,1642.6,73.1,24.828,10.458,True
+CEN-084,3,100.0,35.04,25.8,0.695,CEN,CEN_2020b,2,delta_h-sigma_v,Fine-grained,41.57,1642.6,73.1,24.828,10.458,True
+CEN-085,1,25.0,31.52,21.5,0.56,CEN,CEN_2020b,2,delta_h-sigma_v,Fine-grained,31.25,1749.7,63.4,26.247,12.457,True
+CEN-085,2,50.0,33.43,22.8,0.535,CEN,CEN_2020b,2,delta_h-sigma_v,Fine-grained,31.25,1749.7,63.4,26.247,12.457,True
+CEN-085,3,100.0,36.65,25.0,0.491,CEN,CEN_2020b,2,delta_h-sigma_v,Fine-grained,31.25,1749.7,63.4,26.247,12.457,True
+CEN-086,1,25.0,14.52,10.4,0.545,CEN,CEN_2020e,2,delta_h-sigma_v,Coarse-grained,24.91,1919.2,17.39,,,True
+CEN-086,2,50.0,16.72,12.0,0.518,CEN,CEN_2020e,2,delta_h-sigma_v,Coarse-grained,24.91,1919.2,17.39,,,True
+CEN-086,3,100.0,18.48,13.3,0.495,CEN,CEN_2020e,2,delta_h-sigma_v,Coarse-grained,24.91,1919.2,17.39,,,True
+CEN-087,1,25.0,42.67,29.2,0.387,CEN,CEN_2020e,2,delta_h-sigma_v,Coarse-grained,32.47,1792.2,36.93,19.927,,True
+CEN-087,2,50.0,43.99,30.1,0.369,CEN,CEN_2020e,2,delta_h-sigma_v,Coarse-grained,32.47,1792.2,36.93,19.927,,True
+CEN-087,3,100.0,45.01,30.8,0.355,CEN,CEN_2020e,2,delta_h-sigma_v,Coarse-grained,32.47,1792.2,36.93,19.927,,True
+CEN-090,1,25.0,44.28,37.4,0.707,CEN,CEN_2020e,2,delta_h-sigma_v,Coarse-grained,55.43,1510.2,31.69,26.939,,True
+CEN-090,2,50.0,45.75,38.7,0.672,CEN,CEN_2020e,2,delta_h-sigma_v,Coarse-grained,55.43,1510.2,31.69,26.939,,True
+CEN-090,3,100.0,46.33,39.2,0.658,CEN,CEN_2020e,2,delta_h-sigma_v,Coarse-grained,55.43,1510.2,31.69,26.939,,True
+CEN-091,1,25.0,81.96,59.2,0.61,CEN,CEN_2020e,2,delta_h-sigma_v,Coarse-grained,95.09,1309.8,30.56,,,True
+CEN-091,2,50.0,84.16,60.8,0.547,CEN,CEN_2020e,2,delta_h-sigma_v,Coarse-grained,95.09,1309.8,30.56,,,True
+CEN-091,3,100.0,85.48,61.7,0.512,CEN,CEN_2020e,2,delta_h-sigma_v,Coarse-grained,95.09,1309.8,30.56,,,True
+CEN-092,1,25.0,77.71,59.3,0.553,CEN,CEN_2020e,2,delta_h-sigma_v,Coarse-grained,86.81,1297.4,35.33,19.421,4.401,True
+CEN-092,2,50.0,80.35,61.4,0.473,CEN,CEN_2020e,2,delta_h-sigma_v,Coarse-grained,86.81,1297.4,35.33,19.421,4.401,True
+CEN-092,3,100.0,81.67,62.4,0.435,CEN,CEN_2020e,2,delta_h-sigma_v,Coarse-grained,86.81,1297.4,35.33,19.421,4.401,True
+CEN-093,1,25.0,41.21,29.2,0.763,CEN,CEN_2020e,2,delta_h-sigma_v,Fine-grained,48.83,1584.0,50.03,,,True
+CEN-093,2,50.0,45.46,32.2,0.688,CEN,CEN_2020e,2,delta_h-sigma_v,Fine-grained,48.83,1584.0,50.03,,,True
+CEN-093,3,100.0,49.12,34.8,0.623,CEN,CEN_2020e,2,delta_h-sigma_v,Fine-grained,48.83,1584.0,50.03,,,True
+CEN-094,1,25.0,31.23,21.3,0.69,CEN,CEN_2020e,2,delta_h-sigma_v,Coarse-grained,37.38,1694.9,43.77,21.027,4.984,True
+CEN-094,2,50.0,34.31,23.4,0.645,CEN,CEN_2020e,2,delta_h-sigma_v,Coarse-grained,37.38,1694.9,43.77,21.027,4.984,True
+CEN-094,3,100.0,37.39,25.5,0.6,CEN,CEN_2020e,2,delta_h-sigma_v,Coarse-grained,37.38,1694.9,43.77,21.027,4.984,True
+CEN-095,1,25.0,27.86,20.2,0.556,CEN,CEN_2020e,2,delta_h-sigma_v,Fine-grained,31.51,1786.8,52.72,,,True
+CEN-095,2,50.0,30.35,22.0,0.521,CEN,CEN_2020e,2,delta_h-sigma_v,Fine-grained,31.51,1786.8,52.72,,,True
+CEN-095,3,100.0,33.14,24.1,0.48,CEN,CEN_2020e,2,delta_h-sigma_v,Fine-grained,31.51,1786.8,52.72,,,True
+CEN-096,1,25.0,41.5,30.1,0.371,CEN,CEN_2020e,2,delta_h-sigma_v,Coarse-grained,32.08,1785.0,44.46,23.464,8.454,True
+CEN-096,2,50.0,43.4,31.5,0.343,CEN,CEN_2020e,2,delta_h-sigma_v,Coarse-grained,32.08,1785.0,44.46,23.464,8.454,True
+CEN-096,3,100.0,45.89,33.3,0.308,CEN,CEN_2020e,2,delta_h-sigma_v,Coarse-grained,32.08,1785.0,44.46,23.464,8.454,True
+CEN-097,1,25.0,12.61,15.0,0.393,CEN,CEN_2020e,2,delta_h-sigma_v,Coarse-grained,21.15,1958.7,44.08,20.622,6.719,True
+CEN-097,2,50.0,14.07,16.7,0.365,CEN,CEN_2020e,2,delta_h-sigma_v,Coarse-grained,21.15,1958.7,44.08,20.622,6.719,True
+CEN-097,3,100.0,16.27,19.3,0.323,CEN,CEN_2020e,2,delta_h-sigma_v,Coarse-grained,21.15,1958.7,44.08,20.622,6.719,True
+CEN-098,1,25.0,23.9,16.4,0.353,CEN,CEN_2020e,2,delta_h-sigma_v,Coarse-grained,19.8,1961.9,44.39,,,True
+CEN-098,2,50.0,26.69,18.3,0.322,CEN,CEN_2020e,2,delta_h-sigma_v,Coarse-grained,19.8,1961.9,44.39,,,True
+CEN-098,3,100.0,29.47,20.2,0.291,CEN,CEN_2020e,2,delta_h-sigma_v,Coarse-grained,19.8,1961.9,44.39,,,True
+CEN-099,1,25.0,20.97,14.6,0.336,CEN,CEN_2020e,2,delta_h-sigma_v,Coarse-grained,18.4,2005.9,48.15,22.15,9.75,True
+CEN-099,2,50.0,23.02,16.0,0.314,CEN,CEN_2020e,2,delta_h-sigma_v,Coarse-grained,18.4,2005.9,48.15,22.15,9.75,True
+CEN-099,3,100.0,26.25,18.3,0.278,CEN,CEN_2020e,2,delta_h-sigma_v,Coarse-grained,18.4,2005.9,48.15,22.15,9.75,True
+CEN-100,1,25.0,27.86,18.5,0.298,CEN,CEN_2020e,2,delta_h-sigma_v,Coarse-grained,17.78,1959.2,36.74,,,True
+CEN-100,2,50.0,29.62,19.6,0.281,CEN,CEN_2020e,2,delta_h-sigma_v,Coarse-grained,17.78,1959.2,36.74,,,True
+CEN-100,3,100.0,31.97,21.2,0.255,CEN,CEN_2020e,2,delta_h-sigma_v,Coarse-grained,17.78,1959.2,36.74,,,True
+CEN-101,1,25.0,4.99,4.3,0.533,CEN,CEN_2020e,2,delta_h-sigma_v,Fine-grained,18.03,1952.7,63.88,,,True
+CEN-101,2,50.0,6.31,5.5,0.514,CEN,CEN_2020e,2,delta_h-sigma_v,Fine-grained,18.03,1952.7,63.88,,,True
+CEN-101,3,100.0,9.1,7.9,0.475,CEN,CEN_2020e,2,delta_h-sigma_v,Fine-grained,18.03,1952.7,63.88,,,True
+CEN-103,1,25.0,80.35,57.2,0.749,CEN,CEN_2020e,2,delta_h-sigma_v,Coarse-grained,102.13,1310.9,22.7,24.021,,True
+CEN-103,2,50.0,82.4,58.6,0.692,CEN,CEN_2020e,2,delta_h-sigma_v,Coarse-grained,102.13,1310.9,22.7,24.021,,True
+CEN-103,3,100.0,83.43,59.4,0.659,CEN,CEN_2020e,2,delta_h-sigma_v,Coarse-grained,102.13,1310.9,22.7,24.021,,True
+CEN-105,1,25.0,30.06,21.8,0.326,CEN,CEN_2020d,2,delta_h-sigma_v,Coarse-grained,22.14,1908.5,26.06,,,True
+CEN-105,2,50.0,30.94,22.4,0.316,CEN,CEN_2020d,2,delta_h-sigma_v,Coarse-grained,22.14,1908.5,26.06,,,True
+CEN-105,3,100.0,31.82,23.0,0.306,CEN,CEN_2020d,2,delta_h-sigma_v,Coarse-grained,22.14,1908.5,26.06,,,True
+CEN-106,1,25.0,32.55,23.8,0.155,CEN,CEN_2020d,2,delta_h-sigma_v,Coarse-grained,15.56,2020.3,24.81,15.937,,True
+CEN-106,2,50.0,34.75,25.4,0.131,CEN,CEN_2020d,2,delta_h-sigma_v,Coarse-grained,15.56,2020.3,24.81,15.937,,True
+CEN-106,3,100.0,37.1,27.1,0.105,CEN,CEN_2020d,2,delta_h-sigma_v,Coarse-grained,15.56,2020.3,24.81,15.937,,True
+CEN-107,1,25.0,10.85,9.2,0.612,CEN,CEN_2020d,2,delta_h-sigma_v,Coarse-grained,22.63,1830.2,5.9,,,True
+CEN-107,2,50.0,13.93,11.8,0.566,CEN,CEN_2020d,2,delta_h-sigma_v,Coarse-grained,22.63,1830.2,5.9,,,True
+CEN-107,3,100.0,15.4,13.0,0.545,CEN,CEN_2020d,2,delta_h-sigma_v,Coarse-grained,22.63,1830.2,5.9,,,True
+CEN-108,1,25.0,29.32,21.0,0.78,CEN,CEN_2020d,2,delta_h-sigma_v,Coarse-grained,32.63,1559.5,48.0,16.957,1.17,True
+CEN-108,2,50.0,30.93,22.2,0.753,CEN,CEN_2020d,2,delta_h-sigma_v,Coarse-grained,32.63,1559.5,48.0,16.957,1.17,True
+CEN-108,3,100.0,32.4,23.2,0.731,CEN,CEN_2020d,2,delta_h-sigma_v,Coarse-grained,32.63,1559.5,48.0,16.957,1.17,True
+CEN-109,1,25.0,45.16,31.1,0.481,CEN,CEN_2020d,2,delta_h-sigma_v,Coarse-grained,37.05,1689.3,39.73,17.266,,True
+CEN-109,2,50.0,46.19,31.8,0.466,CEN,CEN_2020d,2,delta_h-sigma_v,Coarse-grained,37.05,1689.3,39.73,17.266,,True
+CEN-109,3,100.0,47.51,32.7,0.447,CEN,CEN_2020d,2,delta_h-sigma_v,Coarse-grained,37.05,1689.3,39.73,17.266,,True
+CEN-110,1,25.0,42.38,28.6,0.484,CEN,CEN_2020d,2,delta_h-sigma_v,Fine-grained,34.26,1711.9,52.59,17.814,,True
+CEN-110,2,50.0,43.99,29.7,0.461,CEN,CEN_2020d,2,delta_h-sigma_v,Fine-grained,34.26,1711.9,52.59,17.814,,True
+CEN-110,3,100.0,45.61,30.8,0.438,CEN,CEN_2020d,2,delta_h-sigma_v,Fine-grained,34.26,1711.9,52.59,17.814,,True
+CEN-111,1,25.0,42.96,28.3,0.656,CEN,CEN_2020d,2,delta_h-sigma_v,Fine-grained,39.0,1595.2,56.76,19.68,5.863,True
+CEN-111,2,50.0,44.57,29.4,0.63,CEN,CEN_2020d,2,delta_h-sigma_v,Fine-grained,39.0,1595.2,56.76,19.68,5.863,True
+CEN-111,3,100.0,46.92,30.9,0.596,CEN,CEN_2020d,2,delta_h-sigma_v,Fine-grained,39.0,1595.2,56.76,19.68,5.863,True
+CEN-112,1,25.0,36.0,41.7,0.519,CEN,CEN_2020d,2,delta_h-sigma_v,Fine-grained,50.64,1532.5,61.49,20.001,6.148,True
+CEN-112,2,50.0,37.0,42.9,0.487,CEN,CEN_2020d,2,delta_h-sigma_v,Fine-grained,50.64,1532.5,61.49,20.001,6.148,True
+CEN-112,3,100.0,38.0,44.1,0.456,CEN,CEN_2020d,2,delta_h-sigma_v,Fine-grained,50.64,1532.5,61.49,20.001,6.148,True
+CEN-113,1,25.0,51.9,38.2,4.108,CEN,CEN_2020d,2,delta_h-sigma_v,Fine-grained,218.48,1021.1,97.79,24.045,10.228,True
+CEN-113,2,50.0,60.99,44.9,3.554,CEN,CEN_2020d,2,delta_h-sigma_v,Fine-grained,218.48,1021.1,97.79,24.045,10.228,True
+CEN-113,3,100.0,69.35,51.0,3.05,CEN,CEN_2020d,2,delta_h-sigma_v,Fine-grained,218.48,1021.1,97.79,24.045,10.228,True
+CEN-114,1,25.0,41.05,29.4,2.493,CEN,CEN_2020d,2,delta_h-sigma_v,Coarse-grained,120.29,1180.0,39.03,75.806,,True
+CEN-114,2,50.0,48.38,34.7,2.231,CEN,CEN_2020d,2,delta_h-sigma_v,Coarse-grained,120.29,1180.0,39.03,75.806,,True
+CEN-114,3,100.0,55.27,39.6,1.988,CEN,CEN_2020d,2,delta_h-sigma_v,Coarse-grained,120.29,1180.0,39.03,75.806,,True
+CEN-115,1,25.0,83.28,57.4,3.183,CEN,CEN_2020d,2,delta_h-sigma_v,Fine-grained,264.11,982.7,50.79,,,True
+CEN-115,2,50.0,89.15,61.5,2.78,CEN,CEN_2020d,2,delta_h-sigma_v,Fine-grained,264.11,982.7,50.79,,,True
+CEN-115,3,100.0,94.15,64.9,2.446,CEN,CEN_2020d,2,delta_h-sigma_v,Fine-grained,264.11,982.7,50.79,,,True
+CEN-116,1,25.0,41.2,30.0,1.724,CEN,CEN_2020d,2,delta_h-sigma_v,Coarse-grained,68.99,1151.0,18.57,42.465,,True
+CEN-116,2,50.0,44.72,32.6,1.622,CEN,CEN_2020d,2,delta_h-sigma_v,Coarse-grained,68.99,1151.0,18.57,42.465,,True
+CEN-116,3,100.0,47.94,34.9,1.533,CEN,CEN_2020d,2,delta_h-sigma_v,Coarse-grained,68.99,1151.0,18.57,42.465,,True
+CEN-117,1,25.0,29.77,23.0,1.56,CEN,CEN_2020d,2,delta_h-sigma_v,Coarse-grained,72.42,1374.4,35.4,50.368,,True
+CEN-117,2,50.0,33.43,25.9,1.463,CEN,CEN_2020d,2,delta_h-sigma_v,Coarse-grained,72.42,1374.4,35.4,50.368,,True
+CEN-117,3,100.0,37.83,29.3,1.35,CEN,CEN_2020d,2,delta_h-sigma_v,Coarse-grained,72.42,1374.4,35.4,50.368,,True
+CEN-118,1,25.0,28.59,22.9,1.056,CEN,CEN_2020d,2,delta_h-sigma_v,Coarse-grained,48.0,1470.9,14.68,,,True
+CEN-118,2,50.0,31.53,25.3,0.992,CEN,CEN_2020d,2,delta_h-sigma_v,Coarse-grained,48.0,1470.9,14.68,,,True
+CEN-118,3,100.0,34.16,27.4,0.936,CEN,CEN_2020d,2,delta_h-sigma_v,Coarse-grained,48.0,1470.9,14.68,,,True
+CEN-119,1,25.0,13.64,11.1,0.947,CEN,CEN_2020d,2,delta_h-sigma_v,Fine-grained,36.17,1648.0,98.93,33.659,,True
+CEN-119,2,50.0,17.01,13.8,0.887,CEN,CEN_2020d,2,delta_h-sigma_v,Fine-grained,36.17,1648.0,98.93,33.659,,True
+CEN-119,3,100.0,19.94,16.2,0.835,CEN,CEN_2020d,2,delta_h-sigma_v,Fine-grained,36.17,1648.0,98.93,33.659,,True
+CEN-120,1,25.0,14.52,11.9,1.255,CEN,CEN_2020d,2,delta_h-sigma_v,Coarse-grained,48.31,1535.4,16.7,,,True
+CEN-120,2,50.0,17.6,14.5,1.189,CEN,CEN_2020d,2,delta_h-sigma_v,Coarse-grained,48.31,1535.4,16.7,,,True
+CEN-120,3,100.0,20.97,17.2,1.119,CEN,CEN_2020d,2,delta_h-sigma_v,Coarse-grained,48.31,1535.4,16.7,,,True
+CEN-121,1,25.0,13.19,9.4,0.658,CEN,CEN_2020d,2,delta_h-sigma_v,Coarse-grained,25.56,1817.9,8.96,28.53,,True
+CEN-121,2,50.0,17.59,12.5,0.602,CEN,CEN_2020d,2,delta_h-sigma_v,Coarse-grained,25.56,1817.9,8.96,28.53,,True
+CEN-121,3,100.0,20.52,14.6,0.563,CEN,CEN_2020d,2,delta_h-sigma_v,Coarse-grained,25.56,1817.9,8.96,28.53,,True
+CEN-122,1,25.0,18.19,12.2,0.641,CEN,CEN_2020d,2,delta_h-sigma_v,Coarse-grained,22.8,1740.7,4.08,27.026,,True
+CEN-122,2,50.0,22.44,15.1,0.587,CEN,CEN_2020d,2,delta_h-sigma_v,Coarse-grained,22.8,1740.7,4.08,27.026,,True
+CEN-122,3,100.0,25.22,17.0,0.552,CEN,CEN_2020d,2,delta_h-sigma_v,Coarse-grained,22.8,1740.7,4.08,27.026,,True
+CEN-123,1,25.0,13.05,10.1,0.594,CEN,CEN_2020d,2,delta_h-sigma_v,Coarse-grained,24.4,1858.8,2.68,26.481,12.628,True
+CEN-123,2,50.0,15.84,12.3,0.555,CEN,CEN_2020d,2,delta_h-sigma_v,Coarse-grained,24.4,1858.8,2.68,26.481,12.628,True
+CEN-123,3,100.0,17.16,13.3,0.538,CEN,CEN_2020d,2,delta_h-sigma_v,Coarse-grained,24.4,1858.8,2.68,26.481,12.628,True
+CEN-124,1,25.0,33.43,22.6,0.57,CEN,CEN_2020d,2,delta_h-sigma_v,Coarse-grained,32.6,1732.5,3.95,27.035,,True
+CEN-124,2,50.0,34.46,23.3,0.556,CEN,CEN_2020d,2,delta_h-sigma_v,Coarse-grained,32.6,1732.5,3.95,27.035,,True
+CEN-124,3,100.0,35.19,23.8,0.546,CEN,CEN_2020d,2,delta_h-sigma_v,Coarse-grained,32.6,1732.5,3.95,27.035,,True
+ODS_001,1,12.0,,51.3,3.511,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,266.0,1051.0,93.0,,,True
+ODS_001,2,17.8,,54.2,3.243,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,266.0,1051.0,93.0,,,True
+ODS_001,3,23.9,,55.3,3.141,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,266.0,1051.0,93.0,,,True
+ODS_001,4,36.9,,56.7,3.011,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,266.0,1051.0,93.0,,,True
+ODS_002,1,19.2,,27.3,4.026,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,189.0,1112.0,93.0,,,True
+ODS_002,2,29.5,,29.4,3.881,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,189.0,1112.0,93.0,,,True
+ODS_002,3,39.3,,30.5,3.805,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,189.0,1112.0,93.0,,,True
+ODS_003,1,19.2,,24.8,4.602,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,200.5,1073.0,93.0,,,True
+ODS_003,2,29.4,,26.5,4.475,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,200.5,1073.0,93.0,,,True
+ODS_003,3,39.3,,27.7,4.386,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,200.5,1073.0,93.0,,,True
+ODS_005,1,1.2,,17.1,5.733,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,220.0,1048.0,93.0,,,True
+ODS_005,2,4.6,,22.6,5.287,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,220.0,1048.0,93.0,,,True
+ODS_005,3,9.0,,25.7,5.035,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,220.0,1048.0,93.0,,,True
+ODS_005,4,19.7,,30.1,4.677,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,220.0,1048.0,93.0,,,True
+ODS_005,5,33.5,,33.0,4.442,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,220.0,1048.0,93.0,,,True
+ODS_006,1,26.3,,55.3,1.127,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,125.0,1258.0,93.0,55.2,25,True
+ODS_006,2,39.2,,56.7,1.06,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,125.0,1258.0,93.0,55.2,25,True
+ODS_006,3,52.7,,57.6,1.017,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,125.0,1258.0,93.0,55.2,25,True
+ODS_007,1,1.1,,39.8,1.405,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,100.2,1333.0,93.0,55.2,25,True
+ODS_007,2,8.2,,44.0,1.237,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,100.2,1333.0,93.0,55.2,25,True
+ODS_007,3,14.5,,46.1,1.153,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,100.2,1333.0,93.0,55.2,25,True
+ODS_007,4,26.8,,50.1,0.993,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,100.2,1333.0,93.0,55.2,25,True
+ODS_007,5,40.7,,51.3,0.946,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,100.2,1333.0,93.0,55.2,25,True
+ODS_007,6,52.7,,51.9,0.922,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,100.2,1333.0,93.0,55.2,25,True
+ODS_008,1,26.3,,53.7,1.155,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,117.5,1243.0,93.0,55.2,25,True
+ODS_008,2,38.5,,55.1,1.09,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,117.5,1243.0,93.0,55.2,25,True
+ODS_008,3,52.7,,56.3,1.034,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,117.5,1243.0,93.0,55.2,25,True
+ODS_009,1,1.1,,57.3,1.973,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,196.0,1131.0,93.0,55.2,25,True
+ODS_009,2,5.0,,61.5,1.68,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,196.0,1131.0,93.0,55.2,25,True
+ODS_009,3,9.4,,62.6,1.604,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,196.0,1131.0,93.0,55.2,25,True
+ODS_009,4,17.3,,64.8,1.45,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,196.0,1131.0,93.0,55.2,25,True
+ODS_009,5,33.6,,66.4,1.339,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,196.0,1131.0,93.0,55.2,25,True
+ODS_009,6,65.1,,67.8,1.242,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,196.0,1131.0,93.0,55.2,25,True
+ODS_010,1,34.0,,34.3,0.884,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,63.2,1514.0,93.0,63,34.2,True
+ODS_010,2,52.0,,35.4,0.852,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,63.2,1514.0,93.0,63,34.2,True
+ODS_010,3,68.9,,35.9,0.838,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,63.2,1514.0,93.0,63,34.2,True
+ODS_011,1,1.1,,14.7,1.375,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,59.6,1525.0,93.0,63,34.2,True
+ODS_011,2,5.3,,18.6,1.266,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,59.6,1525.0,93.0,63,34.2,True
+ODS_011,3,9.7,,24.7,1.096,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,59.6,1525.0,93.0,63,34.2,True
+ODS_011,4,17.9,,26.7,1.041,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,59.6,1525.0,93.0,63,34.2,True
+ODS_011,5,34.0,,29.8,0.954,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,59.6,1525.0,93.0,63,34.2,True
+ODS_011,6,65.1,,32.4,0.882,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,59.6,1525.0,93.0,63,34.2,True
+ODS_012,1,1.1,,33.5,1.638,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,96.4,1317.0,93.0,63,34.2,True
+ODS_012,2,7.8,,39.5,1.4,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,96.4,1317.0,93.0,63,34.2,True
+ODS_012,3,14.2,,42.3,1.289,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,96.4,1317.0,93.0,63,34.2,True
+ODS_012,4,27.9,,45.0,1.182,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,96.4,1317.0,93.0,63,34.2,True
+ODS_012,5,53.9,,47.2,1.094,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,96.4,1317.0,93.0,63,34.2,True
+ODS_012,6,95.8,,49.6,0.999,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,96.4,1317.0,93.0,63,34.2,True
+ODS_013,1,38.3,,45.4,0.961,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,85.1,1371.0,93.0,63,34.2,True
+ODS_013,2,59.1,,47.0,0.903,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,85.1,1371.0,93.0,63,34.2,True
+ODS_013,3,78.5,,48.7,0.842,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,85.1,1371.0,93.0,63,34.2,True
+ODS_014,1,24.4,,37.0,1.124,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,78.8,1416.0,93.0,50.4,18.1,True
+ODS_014,2,48.7,,39.6,1.036,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,78.8,1416.0,93.0,50.4,18.1,True
+ODS_014,3,65.1,,40.4,1.009,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,78.8,1416.0,93.0,50.4,18.1,True
+ODS_016,1,1.1,,38.1,1.667,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,106.9,1282.0,93.0,50.4,18.1,True
+ODS_016,2,4.8,,41.0,1.542,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,106.9,1282.0,93.0,50.4,18.1,True
+ODS_016,3,9.0,,43.0,1.456,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,106.9,1282.0,93.0,50.4,18.1,True
+ODS_016,4,17.2,,45.5,1.348,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,106.9,1282.0,93.0,50.4,18.1,True
+ODS_016,5,33.6,,47.7,1.254,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,106.9,1282.0,93.0,50.4,18.1,True
+ODS_016,6,66.1,,50.3,1.142,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,106.9,1282.0,93.0,50.4,18.1,True
+ODS_017,1,26.3,,35.5,1.038,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,71.2,1447.0,93.0,50.4,18.1,True
+ODS_017,2,40.3,,37.1,0.987,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,71.2,1447.0,93.0,50.4,18.1,True
+ODS_017,3,53.3,,37.8,0.965,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,71.2,1447.0,93.0,50.4,18.1,True
+ODS_017,4,95.8,,40.5,0.88,ODS,Watson_1973,2,strain-sigma_v,Fine-grained,71.2,1447.0,93.0,50.4,18.1,True
+YUD_003,1,25.0,31.91,34.7,22.14,ODS,YU_2015b,2,delta_h-sigma_v,Peat,1590.86,901.82,,,,True
+YUD_003,2,75.0,43.94,47.7,17.533,ODS,YU_2015b,2,delta_h-sigma_v,Peat,1590.86,901.82,,,,True
+YUD_003,3,150.0,54.62,59.3,13.423,ODS,YU_2015b,2,delta_h-sigma_v,Peat,1590.86,901.82,,,,True
+YUD_012,1,25.0,3.12,2.8,3.79,ODS,YU_2015b,2,delta_h-sigma_v,Peat,180.47,1075.6,41.0,,,True
+YUD_012,2,75.0,14.84,13.2,3.278,ODS,YU_2015b,2,delta_h-sigma_v,Peat,180.47,1075.6,41.0,,,True
+YUD_012,3,150.0,27.7,24.7,2.711,ODS,YU_2015b,2,delta_h-sigma_v,Peat,180.47,1075.6,41.0,,,True
+YUD_009,1,25.0,13.0,24.2,14.053,ODS,YU_2015b,2,delta_h-sigma_v,Peat,774.23,832.04,,,,True
+YUD_009,2,75.0,21.53,40.1,10.895,ODS,YU_2015b,2,delta_h-sigma_v,Peat,774.23,832.04,,,,True
+YUD_009,3,150.0,26.58,49.5,9.028,ODS,YU_2015b,2,delta_h-sigma_v,Peat,774.23,832.04,,,,True
+YUD_008,1,25.0,2.98,3.2,1.31,ODS,YU_2015a,2,delta_h-sigma_v,Coarse-grained,41.49,1689.97,13.0,,,True
+YUD_008,2,75.0,5.27,5.7,1.25,ODS,YU_2015a,2,delta_h-sigma_v,Coarse-grained,41.49,1689.97,13.0,,,True
+YUD_008,3,150.0,7.18,7.8,1.2,ODS,YU_2015a,2,delta_h-sigma_v,Coarse-grained,41.49,1689.97,13.0,,,True
+YUD_013,1,25.0,48.03,52.3,0.921,ODS,YU_2016,2,delta_h-sigma_v,Fine-grained,98.6,1326.59,83.0,,,True
+YUD_013,2,75.0,50.2,54.6,0.828,ODS,YU_2016,2,delta_h-sigma_v,Fine-grained,98.6,1326.59,83.0,,,True
+YUD_013,3,150.0,53.14,57.8,0.699,ODS,YU_2016,2,delta_h-sigma_v,Fine-grained,98.6,1326.59,83.0,,,True
+YUD_014,1,25.0,14.26,18.8,1.294,ODS,YU_2016,2,delta_h-sigma_v,Coarse-grained,42.27,1354.52,37.0,,,True
+YUD_014,2,75.0,23.21,30.6,0.961,ODS,YU_2016,2,delta_h-sigma_v,Coarse-grained,42.27,1354.52,37.0,,,True
+YUD_014,3,150.0,28.67,37.8,0.757,ODS,YU_2016,2,delta_h-sigma_v,Coarse-grained,42.27,1354.52,37.0,,,True
+YUD_015,1,25.0,29.18,34.9,0.964,ODS,YU_2016,2,delta_h-sigma_v,Fine-grained,66.63,1474.69,84.0,,,True
+YUD_015,2,75.0,33.5,40.0,0.81,ODS,YU_2016,2,delta_h-sigma_v,Fine-grained,66.63,1474.69,84.0,,,True
+YUD_015,3,150.0,36.82,44.0,0.689,ODS,YU_2016,2,delta_h-sigma_v,Fine-grained,66.63,1474.69,84.0,,,True
+YUD_016,1,25.0,37.58,40.3,0.412,ODS,YU_2016,2,delta_h-sigma_v,Coarse-grained,39.82,1637.8,33.0,,,True
+YUD_016,2,75.0,45.31,48.6,0.215,ODS,YU_2016,2,delta_h-sigma_v,Coarse-grained,39.82,1637.8,33.0,,,True
+YUD_016,3,150.0,49.14,52.7,0.119,ODS,YU_2016,2,delta_h-sigma_v,Coarse-grained,39.82,1637.8,33.0,,,True
+YUD_017,1,25.0,37.78,43.9,1.175,ODS,YU_2016,2,delta_h-sigma_v,Fine-grained,86.29,1345.19,59.0,,,True
+YUD_017,2,75.0,39.48,45.9,1.098,ODS,YU_2016,2,delta_h-sigma_v,Fine-grained,86.29,1345.19,59.0,,,True
+YUD_017,3,150.0,40.64,47.3,1.043,ODS,YU_2016,2,delta_h-sigma_v,Fine-grained,86.29,1345.19,59.0,,,True
+YUD_019,1,25.0,23.2,30.0,1.057,ODS,YU_2016,2,delta_h-sigma_v,Fine-grained,59.5,1432.96,88.0,,,True
+YUD_019,2,75.0,28.35,36.6,0.863,ODS,YU_2016,2,delta_h-sigma_v,Fine-grained,59.5,1432.96,88.0,,,True
+YUD_019,3,150.0,32.12,41.5,0.719,ODS,YU_2016,2,delta_h-sigma_v,Fine-grained,59.5,1432.96,88.0,,,True
+YUD_020,1,25.0,37.33,44.1,0.319,ODS,YU_2016,2,delta_h-sigma_v,Fine-grained,41.49,1685.0,70.0,,,True
+YUD_020,2,75.0,39.73,46.9,0.253,ODS,YU_2016,2,delta_h-sigma_v,Fine-grained,41.49,1685.0,70.0,,,True
+YUD_020,3,150.0,40.94,48.4,0.218,ODS,YU_2016,2,delta_h-sigma_v,Fine-grained,41.49,1685.0,70.0,,,True
+YUD_022,1,25.0,64.14,44.5,1.298,ODS,YU_2016,2,delta_h-sigma_v,Fine-grained,102.25,1313.75,79.0,,,True
+YUD_022,2,75.0,66.14,45.9,1.24,ODS,YU_2016,2,delta_h-sigma_v,Fine-grained,102.25,1313.75,79.0,,,True
+YUD_022,3,150.0,69.14,48.0,1.153,ODS,YU_2016,2,delta_h-sigma_v,Fine-grained,102.25,1313.75,79.0,,,True
+YUD_023,1,25.0,21.44,15.0,0.814,ODS,YU_2016,2,delta_h-sigma_v,Coarse-grained,31.4,1760.77,25.0,,,True
+YUD_023,2,75.0,25.04,17.6,0.759,ODS,YU_2016,2,delta_h-sigma_v,Coarse-grained,31.4,1760.77,25.0,,,True
+YUD_023,3,150.0,27.54,19.3,0.722,ODS,YU_2016,2,delta_h-sigma_v,Coarse-grained,31.4,1760.77,25.0,,,True
+YUD_002,1,25.0,28.09,24.0,1.282,ODS,YU_2015c,2,delta_h-sigma_v,Coarse-grained,59.83,1517.15,42.0,,,True
+YUD_002,2,75.0,30.95,26.5,1.207,ODS,YU_2015c,2,delta_h-sigma_v,Coarse-grained,59.83,1517.15,42.0,,,True
+YUD_002,3,150.0,33.03,28.3,1.153,ODS,YU_2015c,2,delta_h-sigma_v,Coarse-grained,59.83,1517.15,42.0,,,True
+YUD_001,1,25.0,44.65,47.9,1.162,ODS,YU_2015c,2,delta_h-sigma_v,Coarse-grained,98.26,1361.79,39.0,,,True
+YUD_001,2,75.0,45.55,48.8,1.124,ODS,YU_2015c,2,delta_h-sigma_v,Coarse-grained,98.26,1361.79,39.0,,,True
+YUD_001,3,150.0,47.01,50.4,1.058,ODS,YU_2015c,2,delta_h-sigma_v,Coarse-grained,98.26,1361.79,39.0,,,True
+YUD_007,1,25.0,10.73,9.9,2.843,ODS,YU_2015c,2,delta_h-sigma_v,Fine-grained,104.85,1368.65,79.0,,,True
+YUD_007,2,75.0,16.65,15.4,2.609,ODS,YU_2015c,2,delta_h-sigma_v,Fine-grained,104.85,1368.65,79.0,,,True
+YUD_007,3,150.0,21.92,20.3,2.4,ODS,YU_2015c,2,delta_h-sigma_v,Fine-grained,104.85,1368.65,79.0,,,True
+NESCL-001,1,6.13,,5.7,0.932,NESCL,NESCL_1975,2,e-sigma_v,Fine-grained,35.8,1789.3,99.0,36,10,False
+NESCL-001,2,12.26,,5.9,0.928,NESCL,NESCL_1975,2,e-sigma_v,Fine-grained,35.8,1789.3,99.0,36,10,False
+NESCL-001,3,24.51,,6.5,0.916,NESCL,NESCL_1975,2,e-sigma_v,Fine-grained,35.8,1789.3,99.0,36,10,False
+NESCL-001,4,49.03,,7.0,0.906,NESCL,NESCL_1975,2,e-sigma_v,Fine-grained,35.8,1789.3,99.0,36,10,False
+NESCL-001,5,98.07,,8.0,0.885,NESCL,NESCL_1975,2,e-sigma_v,Fine-grained,35.8,1789.3,99.0,36,10,False
+NESCL-002,1,6.13,,22.9,0.857,NESCL,NESCL_1975,2,e-sigma_v,Fine-grained,48.5,1664.3,99.0,36,10,False
+NESCL-002,2,12.26,,24.1,0.829,NESCL,NESCL_1975,2,e-sigma_v,Fine-grained,48.5,1664.3,99.0,36,10,False
+NESCL-002,3,24.51,,25.3,0.8,NESCL,NESCL_1975,2,e-sigma_v,Fine-grained,48.5,1664.3,99.0,36,10,False
+NESCL-002,4,49.03,,26.9,0.761,NESCL,NESCL_1975,2,e-sigma_v,Fine-grained,48.5,1664.3,99.0,36,10,False
+NESCL-002,5,98.07,,28.3,0.727,NESCL,NESCL_1975,2,e-sigma_v,Fine-grained,48.5,1664.3,99.0,36,10,False
+NESCL-003,1,6.13,,1.6,0.913,NESCL,NESCL_1975,2,e-sigma_v,Fine-grained,31.0,1819.7,99.0,32,8,False
+NESCL-003,2,12.26,,1.8,0.909,NESCL,NESCL_1975,2,e-sigma_v,Fine-grained,31.0,1819.7,99.0,32,8,False
+NESCL-003,3,24.51,,2.4,0.897,NESCL,NESCL_1975,2,e-sigma_v,Fine-grained,31.0,1819.7,99.0,32,8,False
+NESCL-003,4,49.03,,2.9,0.887,NESCL,NESCL_1975,2,e-sigma_v,Fine-grained,31.0,1819.7,99.0,32,8,False
+NESCL-003,5,98.07,,3.5,0.876,NESCL,NESCL_1975,2,e-sigma_v,Fine-grained,31.0,1819.7,99.0,32,8,False
+NESCL-004,1,6.13,,0.2,1.045,NESCL,NESCL_1975,2,e-sigma_v,Fine-grained,35.2,1781.3,90.0,32,8,False
+NESCL-004,2,12.26,,0.6,1.037,NESCL,NESCL_1975,2,e-sigma_v,Fine-grained,35.2,1781.3,90.0,32,8,False
+NESCL-004,3,24.51,,1.4,1.021,NESCL,NESCL_1975,2,e-sigma_v,Fine-grained,35.2,1781.3,90.0,32,8,False
+NESCL-004,4,49.03,,2.6,0.996,NESCL,NESCL_1975,2,e-sigma_v,Fine-grained,35.2,1781.3,90.0,32,8,False
+NESCL-004,5,98.07,,3.9,0.969,NESCL,NESCL_1975,2,e-sigma_v,Fine-grained,35.2,1781.3,90.0,32,8,False
+NESCL-006,1,6.13,,0.8,0.955,NESCL,NESCL_1975,2,e-sigma_v,Fine-grained,32.0,1808.5,94.0,31,4,False
+NESCL-006,2,12.26,,1.5,0.941,NESCL,NESCL_1975,2,e-sigma_v,Fine-grained,32.0,1808.5,94.0,31,4,False
+NESCL-006,3,24.51,,2.4,0.923,NESCL,NESCL_1975,2,e-sigma_v,Fine-grained,32.0,1808.5,94.0,31,4,False
+NESCL-006,4,49.03,,3.3,0.906,NESCL,NESCL_1975,2,e-sigma_v,Fine-grained,32.0,1808.5,94.0,31,4,False
+NESCL-006,5,98.07,,4.2,0.888,NESCL,NESCL_1975,2,e-sigma_v,Fine-grained,32.0,1808.5,94.0,31,4,False
+NESCL-007,1,6.13,,4.5,1.027,NESCL,NESCL_1975,2,e-sigma_v,Fine-grained,35.0,1717.2,100.0,36,12,False
+NESCL-007,2,12.26,,5.7,1.002,NESCL,NESCL_1975,2,e-sigma_v,Fine-grained,35.0,1717.2,100.0,36,12,False
+NESCL-007,3,24.51,,6.7,0.98,NESCL,NESCL_1975,2,e-sigma_v,Fine-grained,35.0,1717.2,100.0,36,12,False
+NESCL-007,4,49.03,,7.6,0.961,NESCL,NESCL_1975,2,e-sigma_v,Fine-grained,35.0,1717.2,100.0,36,12,False
+NESCL-007,5,98.07,,9.1,0.929,NESCL,NESCL_1975,2,e-sigma_v,Fine-grained,35.0,1717.2,100.0,36,12,False
+NESCL-008,1,5.17,,39.0,9.799,NESCL,NESCL_1976,2,strain-sigma_v,Peat,973.8,909.8,,,,True
+NESCL-008,2,17.81,,49.4,7.958,NESCL,NESCL_1976,2,strain-sigma_v,Peat,973.8,909.8,,,,True
+NESCL-008,3,30.45,,54.5,7.055,NESCL,NESCL_1976,2,strain-sigma_v,Peat,973.8,909.8,,,,True
+NESCL-008,4,68.52,,65.4,5.126,NESCL,NESCL_1976,2,strain-sigma_v,Peat,973.8,909.8,,,,True
+NESCL-009,1,5.27,,23.2,11.701,NESCL,NESCL_1976,2,strain-sigma_v,Peat,927.9,932.3,,,,True
+NESCL-009,2,17.96,,33.5,9.998,NESCL,NESCL_1976,2,strain-sigma_v,Peat,927.9,932.3,,,,True
+NESCL-009,3,30.64,,39.5,9.006,NESCL,NESCL_1976,2,strain-sigma_v,Peat,927.9,932.3,,,,True
+NESCL-009,4,68.76,,52.5,6.856,NESCL,NESCL_1976,2,strain-sigma_v,Peat,927.9,932.3,,,,True
+NESCL-010,1,5.22,,31.7,12.434,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1090.9,908.2,,,,True
+NESCL-010,2,17.91,,43.9,10.034,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1090.9,908.2,,,,True
+NESCL-010,3,30.5,,50.2,8.795,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1090.9,908.2,,,,True
+NESCL-010,4,68.37,,63.0,6.278,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1090.9,908.2,,,,True
+NESCL-011,1,5.12,,27.6,4.612,NESCL,NESCL_1976,2,strain-sigma_v,Peat,390.9,949.9,,,,True
+NESCL-011,2,18.39,,34.5,4.077,NESCL,NESCL_1976,2,strain-sigma_v,Peat,390.9,949.9,,,,True
+NESCL-011,3,31.36,,38.6,3.76,NESCL,NESCL_1976,2,strain-sigma_v,Peat,390.9,949.9,,,,True
+NESCL-011,4,70.81,,46.6,3.139,NESCL,NESCL_1976,2,strain-sigma_v,Peat,390.9,949.9,,,,True
+NESCL-012,1,5.17,,61.0,6.321,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,509.3,866.6,,NP,NP,True
+NESCL-012,2,18.34,,70.2,4.594,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,509.3,866.6,,NP,NP,True
+NESCL-012,3,31.55,,73.2,4.031,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,509.3,866.6,,NP,NP,True
+NESCL-012,4,71.34,,78.0,3.13,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,509.3,866.6,,NP,NP,True
+NESCL-013,1,5.22,,64.8,5.292,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,513.4,916.3,,NP,NP,True
+NESCL-013,2,18.58,,70.0,4.362,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,513.4,916.3,,NP,NP,True
+NESCL-013,3,31.84,,72.0,4.005,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,513.4,916.3,,NP,NP,True
+NESCL-013,4,71.63,,75.7,3.343,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,513.4,916.3,,NP,NP,True
+NESCL-014,1,4.17,,30.0,2.672,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,101.4,1025.2,88.0,55.5,18,True
+NESCL-014,2,14.17,,35.0,2.409,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,101.4,1025.2,88.0,55.5,18,True
+NESCL-014,3,24.18,,38.0,2.252,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,101.4,1025.2,88.0,55.5,18,True
+NESCL-014,4,54.58,,42.0,2.042,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,101.4,1025.2,88.0,55.5,18,True
+NESCL-015,1,5.17,,40.0,1.672,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,152.5,1513.7,88.0,55.5,18,True
+NESCL-015,2,18.39,,45.0,1.45,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,152.5,1513.7,88.0,55.5,18,True
+NESCL-015,3,31.46,,48.0,1.316,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,152.5,1513.7,88.0,55.5,18,True
+NESCL-015,4,70.91,,51.0,1.182,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,152.5,1513.7,88.0,55.5,18,True
+NESCL-016,1,5.12,,40.1,1.443,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,103.8,1334.3,,35.7,16,True
+NESCL-016,2,17.62,,44.9,1.247,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,103.8,1334.3,,35.7,16,True
+NESCL-016,3,30.16,,46.9,1.165,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,103.8,1334.3,,35.7,16,True
+NESCL-016,4,67.56,,49.7,1.051,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,103.8,1334.3,,35.7,16,True
+NESCL-017,1,4.79,,42.9,0.932,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,78.0,1404.8,,36.3,14.4,True
+NESCL-017,2,16.76,,46.8,0.8,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,78.0,1404.8,,36.3,14.4,True
+NESCL-017,3,28.58,,48.4,0.746,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,78.0,1404.8,,36.3,14.4,True
+NESCL-017,4,64.49,,50.9,0.661,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,78.0,1404.8,,36.3,14.4,True
+NESCL-018,1,5.27,,25.4,0.969,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,55.5,1573.0,,,,True
+NESCL-018,2,18.29,,28.7,0.882,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,55.5,1573.0,,,,True
+NESCL-018,3,31.22,,30.7,0.829,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,55.5,1573.0,,,,True
+NESCL-018,4,69.9,,34.0,0.742,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,55.5,1573.0,,,,True
+NESCL-019,1,5.08,,26.3,0.831,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,50.8,1621.1,,39,20,True
+NESCL-019,2,17.62,,29.2,0.758,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,50.8,1621.1,,39,20,True
+NESCL-019,3,30.31,,31.0,0.714,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,50.8,1621.1,,39,20,True
+NESCL-019,4,68.13,,34.2,0.634,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,50.8,1621.1,,39,20,True
+NESCL-020,1,5.17,,19.0,0.899,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,40.2,1597.0,81.0,43,18,True
+NESCL-020,2,18.53,,21.0,0.852,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,40.2,1597.0,81.0,43,18,True
+NESCL-020,3,31.79,,22.0,0.828,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,40.2,1597.0,81.0,43,18,True
+NESCL-020,4,71.72,,24.0,0.781,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,40.2,1597.0,81.0,43,18,True
+NESCL-021,1,5.36,,31.0,0.77,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,53.4,1597.0,,30.5,12,True
+NESCL-021,2,18.67,,34.0,0.693,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,53.4,1597.0,,30.5,12,True
+NESCL-021,3,31.98,,36.0,0.641,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,53.4,1597.0,,30.5,12,True
+NESCL-021,4,72.25,,38.0,0.59,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,53.4,1597.0,,30.5,12,True
+NESCL-022,1,5.27,,8.0,0.542,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,22.2,1946.2,,30.5,12,True
+NESCL-022,2,18.19,,9.0,0.526,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,22.2,1946.2,,30.5,12,True
+NESCL-022,3,31.17,,11.0,0.492,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,22.2,1946.2,,30.5,12,True
+NESCL-022,4,69.95,,14.0,0.442,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,22.2,1946.2,,30.5,12,True
+NESCL-023,1,5.17,,12.0,0.734,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,34.2,1818.1,,NP,NP,True
+NESCL-023,2,17.72,,13.6,0.703,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,34.2,1818.1,,NP,NP,True
+NESCL-023,3,30.36,,14.1,0.693,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,34.2,1818.1,,NP,NP,True
+NESCL-023,4,68.04,,15.0,0.675,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,34.2,1818.1,,NP,NP,True
+NESCL-024,1,4.93,,21.2,7.359,NESCL,NESCL_1976,2,strain-sigma_v,Peat,566.1,941.9,,,,True
+NESCL-024,2,17.09,,30.7,6.351,NESCL,NESCL_1976,2,strain-sigma_v,Peat,566.1,941.9,,,,True
+NESCL-024,3,29.35,,35.7,5.821,NESCL,NESCL_1976,2,strain-sigma_v,Peat,566.1,941.9,,,,True
+NESCL-024,4,65.98,,48.0,4.516,NESCL,NESCL_1976,2,strain-sigma_v,Peat,566.1,941.9,,,,True
+NESCL-025,1,5.08,,24.3,13.171,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1055.5,925.9,,,,True
+NESCL-025,2,17.81,,53.0,7.798,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1055.5,925.9,,,,True
+NESCL-025,3,30.45,,62.0,6.113,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1055.5,925.9,,,,True
+NESCL-025,4,68.47,,75.0,3.68,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1055.5,925.9,,,,True
+NESCL-026,1,5.08,,30.6,8.423,NESCL,NESCL_1976,2,strain-sigma_v,Peat,732.3,919.5,,,,True
+NESCL-026,2,17.57,,42.0,6.875,NESCL,NESCL_1976,2,strain-sigma_v,Peat,732.3,919.5,,,,True
+NESCL-026,3,30.07,,48.7,5.965,NESCL,NESCL_1976,2,strain-sigma_v,Peat,732.3,919.5,,,,True
+NESCL-026,4,67.32,,59.0,4.567,NESCL,NESCL_1976,2,strain-sigma_v,Peat,732.3,919.5,,,,True
+NESCL-027,1,5.08,,30.6,8.423,NESCL,NESCL_1976,2,strain-sigma_v,Peat,732.3,919.5,,,,True
+NESCL-027,2,17.57,,42.0,6.875,NESCL,NESCL_1976,2,strain-sigma_v,Peat,732.3,919.5,,,,True
+NESCL-027,3,30.07,,48.7,5.965,NESCL,NESCL_1976,2,strain-sigma_v,Peat,732.3,919.5,,,,True
+NESCL-027,4,67.32,,59.0,4.567,NESCL,NESCL_1976,2,strain-sigma_v,Peat,732.3,919.5,,,,True
+NESCL-028,1,5.03,,33.4,16.537,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1466.2,892.2,,,,True
+NESCL-028,2,17.48,,51.0,11.902,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1466.2,892.2,,,,True
+NESCL-028,3,30.02,,61.5,9.138,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1466.2,892.2,,,,True
+NESCL-028,4,67.85,,72.9,6.136,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1466.2,892.2,,,,True
+NESCL-029,1,5.36,,41.3,14.842,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1493.7,885.8,,,,True
+NESCL-029,2,18.77,,55.8,10.928,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1493.7,885.8,,,,True
+NESCL-029,3,31.98,,63.5,8.85,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1493.7,885.8,,,,True
+NESCL-029,4,72.06,,74.3,5.936,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1493.7,885.8,,,,True
+NESCL-030,1,4.98,,59.5,3.779,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,346.0,1009.2,,NP,NP,True
+NESCL-030,2,17.38,,66.7,2.929,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,346.0,1009.2,,NP,NP,True
+NESCL-030,3,29.78,,70.0,2.54,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,346.0,1009.2,,NP,NP,True
+NESCL-030,4,66.98,,73.7,2.103,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,346.0,1009.2,,NP,NP,True
+NESCL-031,1,5.03,,14.2,1.984,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,73.4,1331.1,,,,True
+NESCL-031,2,17.33,,20.1,1.779,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,73.4,1331.1,,,,True
+NESCL-031,3,29.49,,24.5,1.626,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,73.4,1331.1,,,,True
+NESCL-031,4,66.36,,30.2,1.428,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,73.4,1331.1,,,,True
+NESCL-032,1,5.51,,21.0,0.679,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,38.0,1733.2,,,,True
+NESCL-032,2,18.96,,23.9,0.618,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,38.0,1733.2,,,,True
+NESCL-032,3,32.46,,25.4,0.586,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,38.0,1733.2,,,,True
+NESCL-032,4,72.73,,27.9,0.533,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,38.0,1733.2,,,,True
+NESCL-033,1,5.12,,27.2,0.814,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,49.3,1600.2,,,,True
+NESCL-033,2,17.91,,30.3,0.736,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,49.3,1600.2,,,,True
+NESCL-033,3,30.64,,32.0,0.694,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,49.3,1600.2,,,,True
+NESCL-033,4,68.13,,35.1,0.617,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,49.3,1600.2,,,,True
+NESCL-034,1,4.98,,52.8,10.254,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1382.0,932.3,,,,True
+NESCL-034,2,17.24,,56.9,9.277,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1382.0,932.3,,,,True
+NESCL-034,3,29.64,,62.4,7.965,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1382.0,932.3,,,,True
+NESCL-034,4,66.55,,72.0,5.676,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1382.0,932.3,,,,True
+NESCL-035,1,5.46,,57.9,7.347,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1128.0,929.1,,,,True
+NESCL-035,2,18.72,,65.2,5.899,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1128.0,929.1,,,,True
+NESCL-035,3,31.84,,68.9,5.166,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1128.0,929.1,,,,True
+NESCL-035,4,71.44,,74.7,4.016,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1128.0,929.1,,,,True
+NESCL-036,1,5.17,,33.7,0.558,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,44.2,1638.7,60.0,37.5,20,True
+NESCL-036,2,18.34,,40.3,0.403,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,44.2,1638.7,60.0,37.5,20,True
+NESCL-036,3,31.6,,42.1,0.36,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,44.2,1638.7,60.0,37.5,20,True
+NESCL-036,4,71.29,,45.5,0.28,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,44.2,1638.7,60.0,37.5,20,True
+NESCL-037,1,5.36,,35.0,0.614,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,51.2,1625.9,,40,20,True
+NESCL-037,2,18.86,,41.0,0.465,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,51.2,1625.9,,40,20,True
+NESCL-037,3,32.32,,43.0,0.415,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,51.2,1625.9,,40,20,True
+NESCL-037,4,72.87,,47.0,0.316,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,51.2,1625.9,,40,20,True
+NESCL-038,1,5.08,,43.0,0.599,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,60.9,1531.4,,40,20,True
+NESCL-038,2,17.67,,46.0,0.515,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,60.9,1531.4,,40,20,True
+NESCL-038,3,30.26,,48.0,0.459,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,60.9,1531.4,,40,20,True
+NESCL-038,4,68.32,,50.0,0.403,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,60.9,1531.4,,40,20,True
+NESCL-039,1,4.69,,40.0,0.521,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,44.5,1521.8,,40,20,True
+NESCL-039,2,16.71,,43.0,0.445,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,44.5,1521.8,,40,20,True
+NESCL-039,3,28.44,,47.0,0.344,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,44.5,1521.8,,40,20,True
+NESCL-039,4,64.3,,50.0,0.268,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,44.5,1521.8,,40,20,True
+NESCL-040,1,5.22,,2.1,15.511,NESCL,NESCL_1976,2,strain-sigma_v,Peat,586.2,610.3,,,,True
+NESCL-040,2,18.24,,8.8,14.381,NESCL,NESCL_1976,2,strain-sigma_v,Peat,586.2,610.3,,,,True
+NESCL-040,3,31.22,,25.8,11.514,NESCL,NESCL_1976,2,strain-sigma_v,Peat,586.2,610.3,,,,True
+NESCL-040,4,69.95,,49.3,7.551,NESCL,NESCL_1976,2,strain-sigma_v,Peat,586.2,610.3,,,,True
+NESCL-041,1,4.79,,4.8,9.869,NESCL,NESCL_1976,2,strain-sigma_v,Peat,363.3,608.7,,,,True
+NESCL-041,2,17.09,,8.6,9.435,NESCL,NESCL_1976,2,strain-sigma_v,Peat,363.3,608.7,,,,True
+NESCL-041,3,29.35,,20.6,8.065,NESCL,NESCL_1976,2,strain-sigma_v,Peat,363.3,608.7,,,,True
+NESCL-041,4,66.17,,42.3,5.588,NESCL,NESCL_1976,2,strain-sigma_v,Peat,363.3,608.7,,,,True
+NESCL-042,1,5.17,,13.5,20.324,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1392.6,908.2,,,,True
+NESCL-042,2,18.1,,28.5,16.626,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1392.6,908.2,,,,True
+NESCL-042,3,30.88,,39.9,13.816,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1392.6,908.2,,,,True
+NESCL-042,4,69.14,,59.1,9.083,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1392.6,908.2,,,,True
+NESCL-043,1,5.22,,19.1,18.273,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1360.4,919.5,,,,True
+NESCL-043,2,17.91,,34.2,14.676,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1360.4,919.5,,,,True
+NESCL-043,3,30.64,,44.3,12.27,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1360.4,919.5,,,,True
+NESCL-043,4,68.61,,60.6,8.387,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1360.4,919.5,,,,True
+NESCL-044,1,5.12,,45.5,10.843,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1215.7,908.2,,,,True
+NESCL-044,2,18.15,,53.4,9.126,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1215.7,908.2,,,,True
+NESCL-044,3,31.17,,59.8,7.736,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1215.7,908.2,,,,True
+NESCL-044,4,70.1,,70.1,5.497,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1215.7,908.2,,,,True
+NESCL-045,1,5.36,,27.8,10.348,NESCL,NESCL_1976,2,strain-sigma_v,Peat,850.0,906.6,,,,True
+NESCL-045,2,18.58,,38.2,8.714,NESCL,NESCL_1976,2,strain-sigma_v,Peat,850.0,906.6,,,,True
+NESCL-045,3,31.74,,42.7,8.006,NESCL,NESCL_1976,2,strain-sigma_v,Peat,850.0,906.6,,,,True
+NESCL-045,4,70.86,,53.0,6.387,NESCL,NESCL_1976,2,strain-sigma_v,Peat,850.0,906.6,,,,True
+NESCL-046,1,5.17,,57.0,11.146,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1553.0,877.8,,,,True
+NESCL-046,2,18.1,,70.0,7.474,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1553.0,877.8,,,,True
+NESCL-046,3,30.98,,74.2,6.288,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1553.0,877.8,,,,True
+NESCL-046,4,69.47,,80.2,4.593,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1553.0,877.8,,,,True
+NESCL-047,1,5.08,,50.5,16.072,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1955.1,893.8,,,,True
+NESCL-047,2,17.62,,65.6,10.864,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1955.1,893.8,,,,True
+NESCL-047,3,30.26,,72.7,8.416,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1955.1,893.8,,,,True
+NESCL-047,4,67.65,,80.1,5.863,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1955.1,893.8,,,,True
+NESCL-048,1,4.93,,34.8,16.729,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1500.0,882.6,,,,True
+NESCL-048,2,17.52,,47.3,13.33,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1500.0,882.6,,,,True
+NESCL-048,3,30.07,,57.2,10.638,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1500.0,882.6,,,,True
+NESCL-048,4,67.85,,69.8,7.212,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1500.0,882.6,,,,True
+NESCL-049,1,5.27,,31.6,13.926,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1204.9,897.0,,,,True
+NESCL-049,2,18.24,,46.1,10.762,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1204.9,897.0,,,,True
+NESCL-049,3,31.03,,54.3,8.972,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1204.9,897.0,,,,True
+NESCL-049,4,69.81,,67.2,6.157,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1204.9,897.0,,,,True
+NESCL-050,1,5.03,,43.1,13.887,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1459.0,893.8,,,,True
+NESCL-050,2,17.52,,56.3,10.433,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1459.0,893.8,,,,True
+NESCL-050,3,30.07,,63.8,8.471,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1459.0,893.8,,,,True
+NESCL-050,4,67.27,,73.2,6.012,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1459.0,893.8,,,,True
+NESCL-051,1,5.27,,35.0,12.974,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1211.0,914.7,,,,True
+NESCL-051,2,18.72,,49.3,9.9,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1211.0,914.7,,,,True
+NESCL-051,3,32.32,,56.0,8.459,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1211.0,914.7,,,,True
+NESCL-051,4,72.83,,68.1,5.858,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1211.0,914.7,,,,True
+NESCL-052,1,5.6,,47.9,9.273,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1068.6,889.0,,,,True
+NESCL-052,2,19.34,,56.5,7.577,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1068.6,889.0,,,,True
+NESCL-052,3,33.28,,61.1,6.67,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1068.6,889.0,,,,True
+NESCL-052,4,74.84,,70.1,4.896,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1068.6,889.0,,,,True
+NESCL-053,1,4.88,,35.2,8.573,NESCL,NESCL_1976,2,strain-sigma_v,Peat,781.9,895.4,,,,True
+NESCL-053,2,17.28,,44.0,7.273,NESCL,NESCL_1976,2,strain-sigma_v,Peat,781.9,895.4,,,,True
+NESCL-053,3,29.78,,49.9,6.402,NESCL,NESCL_1976,2,strain-sigma_v,Peat,781.9,895.4,,,,True
+NESCL-053,4,66.94,,60.2,4.88,NESCL,NESCL_1976,2,strain-sigma_v,Peat,781.9,895.4,,,,True
+NESCL-054,1,5.22,,18.9,7.704,NESCL,NESCL_1976,2,strain-sigma_v,Peat,583.1,954.7,,,,True
+NESCL-054,2,17.62,,30.9,6.416,NESCL,NESCL_1976,2,strain-sigma_v,Peat,583.1,954.7,,,,True
+NESCL-054,3,31.46,,36.4,5.826,NESCL,NESCL_1976,2,strain-sigma_v,Peat,583.1,954.7,,,,True
+NESCL-054,4,71.1,,48.2,4.56,NESCL,NESCL_1976,2,strain-sigma_v,Peat,583.1,954.7,,,,True
+NESCL-055,1,5.12,,20.4,7.841,NESCL,NESCL_1976,2,strain-sigma_v,Peat,598.6,943.5,,,,True
+NESCL-055,2,18.24,,28.3,6.963,NESCL,NESCL_1976,2,strain-sigma_v,Peat,598.6,943.5,,,,True
+NESCL-055,3,31.36,,33.2,6.419,NESCL,NESCL_1976,2,strain-sigma_v,Peat,598.6,943.5,,,,True
+NESCL-055,4,70.77,,43.5,5.275,NESCL,NESCL_1976,2,strain-sigma_v,Peat,598.6,943.5,,,,True
+NESCL-056,1,5.36,,40.0,9.181,NESCL,NESCL_1976,2,strain-sigma_v,Peat,864.0,852.2,,,,True
+NESCL-056,2,18.67,,50.4,7.416,NESCL,NESCL_1976,2,strain-sigma_v,Peat,864.0,852.2,,,,True
+NESCL-056,3,32.03,,56.4,6.398,NESCL,NESCL_1976,2,strain-sigma_v,Peat,864.0,852.2,,,,True
+NESCL-056,4,71.87,,64.6,5.007,NESCL,NESCL_1976,2,strain-sigma_v,Peat,864.0,852.2,,,,True
+NESCL-057,1,5.12,,29.1,6.854,NESCL,NESCL_1976,2,strain-sigma_v,Peat,587.3,930.7,,,,True
+NESCL-057,2,18.05,,40.9,5.547,NESCL,NESCL_1976,2,strain-sigma_v,Peat,587.3,930.7,,,,True
+NESCL-057,3,30.98,,45.1,5.081,NESCL,NESCL_1976,2,strain-sigma_v,Peat,587.3,930.7,,,,True
+NESCL-057,4,69.9,,53.4,4.162,NESCL,NESCL_1976,2,strain-sigma_v,Peat,587.3,930.7,,,,True
+NESCL-058,1,5.08,,18.0,4.566,NESCL,NESCL_1976,2,strain-sigma_v,Peat,337.1,965.9,,,,True
+NESCL-058,2,17.48,,25.9,4.03,NESCL,NESCL_1976,2,strain-sigma_v,Peat,337.1,965.9,,,,True
+NESCL-058,3,29.83,,31.2,3.67,NESCL,NESCL_1976,2,strain-sigma_v,Peat,337.1,965.9,,,,True
+NESCL-058,4,66.79,,41.7,2.957,NESCL,NESCL_1976,2,strain-sigma_v,Peat,337.1,965.9,,,,True
+NESCL-059,1,4.93,,30.2,1.79,NESCL,NESCL_1976,2,strain-sigma_v,Peat,175.34,1102.1,,NP,NP,True
+NESCL-059,2,17.24,,36.5,1.538,NESCL,NESCL_1976,2,strain-sigma_v,Peat,175.34,1102.1,,NP,NP,True
+NESCL-059,3,29.64,,39.9,1.402,NESCL,NESCL_1976,2,strain-sigma_v,Peat,175.34,1102.1,,NP,NP,True
+NESCL-059,4,66.55,,46.2,1.151,NESCL,NESCL_1976,2,strain-sigma_v,Peat,175.34,1102.1,,NP,NP,True
+NESCL-060,1,5.41,,14.5,0.892,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,39.1,1678.7,16.0,NP,NP,True
+NESCL-060,2,17.67,,16.0,0.858,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,39.1,1678.7,16.0,NP,NP,True
+NESCL-060,3,30.02,,16.6,0.845,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,39.1,1678.7,16.0,NP,NP,True
+NESCL-060,4,67.13,,17.6,0.823,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,39.1,1678.7,16.0,NP,NP,True
+NESCL-061,1,5.65,,5.9,0.954,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,35.4,1741.2,16.5,NP,NP,True
+NESCL-061,2,18.24,,7.4,0.923,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,35.4,1741.2,16.5,NP,NP,True
+NESCL-061,3,30.83,,8.1,0.908,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,35.4,1741.2,16.5,NP,NP,True
+NESCL-061,4,68.61,,9.3,0.883,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,35.4,1741.2,16.5,NP,NP,True
+NESCL-062,1,5.51,,7.9,0.801,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,33.4,1821.3,22.0,NP,NP,True
+NESCL-062,2,19.34,,9.3,0.774,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,33.4,1821.3,22.0,NP,NP,True
+NESCL-062,3,33.13,,9.9,0.762,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,33.4,1821.3,22.0,NP,NP,True
+NESCL-062,4,74.31,,10.8,0.744,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,33.4,1821.3,22.0,NP,NP,True
+NESCL-063,1,1.29,,4.8,0.915,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,33.0,1765.2,22.0,NP,NP,True
+NESCL-063,2,2.82,,5.3,0.905,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,33.0,1765.2,22.0,NP,NP,True
+NESCL-063,3,4.36,,5.7,0.897,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,33.0,1765.2,22.0,NP,NP,True
+NESCL-063,4,8.76,,7.0,0.871,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,33.0,1765.2,22.0,NP,NP,True
+NESCL-063,5,17.67,,8.2,0.847,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,33.0,1765.2,22.0,NP,NP,True
+NESCL-063,6,36.44,,10.5,0.8,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,33.0,1765.2,22.0,NP,NP,True
+NESCL-063,7,74.88,,11.9,0.772,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,33.0,1765.2,22.0,NP,NP,True
+NESCL-064,1,5.46,,2.6,0.875,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,30.6,1811.7,22.2,NP,NP,True
+NESCL-064,2,18.34,,5.3,0.823,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,30.6,1811.7,22.2,NP,NP,True
+NESCL-064,3,31.12,,6.0,0.809,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,30.6,1811.7,22.2,NP,NP,True
+NESCL-064,4,69.57,,7.0,0.79,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,30.6,1811.7,22.2,NP,NP,True
+NESCL-065,1,6.03,,1.7,0.842,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,29.3,1842.1,22.0,NP,NP,True
+NESCL-065,2,19.58,,4.9,0.782,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,29.3,1842.1,22.0,NP,NP,True
+NESCL-065,3,33.23,,5.6,0.769,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,29.3,1842.1,22.0,NP,NP,True
+NESCL-065,4,73.88,,6.5,0.752,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,29.3,1842.1,22.0,NP,NP,True
+NESCL-066,1,5.46,,1.8,0.789,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,27.47,1867.8,30.0,NP,NP,True
+NESCL-066,2,18.72,,2.8,0.771,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,27.47,1867.8,30.0,NP,NP,True
+NESCL-066,3,31.79,,3.9,0.751,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,27.47,1867.8,30.0,NP,NP,True
+NESCL-066,4,71.77,,5.2,0.727,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,27.47,1867.8,30.0,NP,NP,True
+NESCL-067,1,5.17,,1.2,0.846,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,28.24,1832.5,29.8,Np,Np,True
+NESCL-067,2,18.05,,2.7,0.818,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,28.24,1832.5,29.8,Np,Np,True
+NESCL-067,3,30.83,,3.9,0.796,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,28.24,1832.5,29.8,Np,Np,True
+NESCL-067,4,69.38,,5.3,0.769,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,28.24,1832.5,29.8,Np,Np,True
+NESCL-068,1,4.84,,7.4,0.889,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,33.76,1750.8,30.0,NP,NP,True
+NESCL-068,2,17.19,,8.4,0.869,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,33.76,1750.8,30.0,NP,NP,True
+NESCL-068,3,29.69,,8.9,0.858,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,33.76,1750.8,30.0,NP,NP,True
+NESCL-068,4,67.32,,10.1,0.834,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,33.76,1750.8,30.0,NP,NP,True
+NESCL-069,1,5.36,,12.6,0.879,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,39.2,1728.4,30.0,NP,NP,True
+NESCL-069,2,17.62,,14.2,0.845,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,39.2,1728.4,30.0,NP,NP,True
+NESCL-069,3,29.88,,14.8,0.832,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,39.2,1728.4,30.0,NP,NP,True
+NESCL-069,4,66.89,,15.9,0.808,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,39.2,1728.4,30.0,NP,NP,True
+NESCL-070,1,5.79,,10.9,0.888,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,37.4,1731.6,30.0,NP,NP,True
+NESCL-070,2,18.86,,11.8,0.869,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,37.4,1731.6,30.0,NP,NP,True
+NESCL-070,3,31.79,,12.1,0.862,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,37.4,1731.6,30.0,NP,NP,True
+NESCL-070,4,71.01,,12.9,0.845,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,37.4,1731.6,30.0,NP,NP,True
+NESCL-071,1,5.27,,51.6,2.877,NESCL,NESCL_1976,2,strain-sigma_v,Peat,426.92,986.7,,,,True
+NESCL-071,2,17.81,,57.2,2.428,NESCL,NESCL_1976,2,strain-sigma_v,Peat,426.92,986.7,,,,True
+NESCL-071,3,30.16,,59.4,2.252,NESCL,NESCL_1976,2,strain-sigma_v,Peat,426.92,986.7,,,,True
+NESCL-071,4,67.42,,64.8,1.82,NESCL,NESCL_1976,2,strain-sigma_v,Peat,426.92,986.7,,,,True
+NESCL-072,1,5.89,,14.5,0.871,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,37.2,1673.9,16.2,NP,NP,True
+NESCL-072,2,19.01,,16.0,0.838,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,37.2,1673.9,16.2,NP,NP,True
+NESCL-072,3,32.08,,16.7,0.823,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,37.2,1673.9,16.2,NP,NP,True
+NESCL-072,4,70.72,,18.2,0.79,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,37.2,1673.9,16.2,NP,NP,True
+NESCL-073,1,5.75,,9.2,0.705,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,29.0,1834.1,7.0,NP,NP,True
+NESCL-073,2,18.82,,9.7,0.696,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,29.0,1834.1,7.0,NP,NP,True
+NESCL-073,3,31.89,,10.0,0.69,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,29.0,1834.1,7.0,NP,NP,True
+NESCL-073,4,70.86,,10.5,0.681,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,29.0,1834.1,7.0,NP,NP,True
+NESCL-074,1,5.36,,4.3,0.713,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,26.2,1882.2,7.0,NP,NP,True
+NESCL-074,2,17.72,,5.6,0.69,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,26.2,1882.2,7.0,NP,NP,True
+NESCL-074,3,30.07,,6.0,0.683,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,26.2,1882.2,7.0,NP,NP,True
+NESCL-074,4,66.84,,6.5,0.674,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,26.2,1882.2,7.0,NP,NP,True
+NESCL-075,1,1.24,,1.3,0.792,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,28.0,1882.2,12.0,NP,NP,True
+NESCL-075,2,2.73,,2.2,0.776,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,28.0,1882.2,12.0,NP,NP,True
+NESCL-075,3,5.55,,2.5,0.77,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,28.0,1882.2,12.0,NP,NP,True
+NESCL-075,4,11.25,,3.0,0.761,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,28.0,1882.2,12.0,NP,NP,True
+NESCL-075,5,22.65,,3.4,0.754,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,28.0,1882.2,12.0,NP,NP,True
+NESCL-075,6,35.1,,3.6,0.75,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,28.0,1882.2,12.0,NP,NP,True
+NESCL-075,7,67.51,,4.0,0.743,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,28.0,1882.2,12.0,NP,NP,True
+NESCL-076,1,5.55,,2.4,0.693,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,25.3,1928.6,12.0,NP,NP,True
+NESCL-076,2,18.15,,3.8,0.669,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,25.3,1928.6,12.0,NP,NP,True
+NESCL-076,3,30.88,,3.9,0.667,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,25.3,1928.6,12.0,NP,NP,True
+NESCL-076,4,68.47,,4.5,0.657,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,25.3,1928.6,12.0,NP,NP,True
+NESCL-077,1,4.84,,13.1,5.863,NESCL,NESCL_1976,2,strain-sigma_v,Peat,421.2,989.9,,,,True
+NESCL-077,2,17.09,,21.2,5.223,NESCL,NESCL_1976,2,strain-sigma_v,Peat,421.2,989.9,,,,True
+NESCL-077,3,29.45,,27.6,4.718,NESCL,NESCL_1976,2,strain-sigma_v,Peat,421.2,989.9,,,,True
+NESCL-077,4,66.65,,38.4,3.865,NESCL,NESCL_1976,2,strain-sigma_v,Peat,421.2,989.9,,,,True
+NESCL-078,1,5.17,,43.3,8.91,NESCL,NESCL_1976,2,strain-sigma_v,Peat,846.3,812.1,,,,True
+NESCL-078,2,18.0,,50.2,7.704,NESCL,NESCL_1976,2,strain-sigma_v,Peat,846.3,812.1,,,,True
+NESCL-078,3,30.55,,54.2,7.005,NESCL,NESCL_1976,2,strain-sigma_v,Peat,846.3,812.1,,,,True
+NESCL-078,4,68.52,,60.4,5.922,NESCL,NESCL_1976,2,strain-sigma_v,Peat,846.3,812.1,,,,True
+NESCL-079,1,5.12,,11.2,1.953,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,72.8,1387.2,,,,True
+NESCL-079,2,17.52,,13.5,1.877,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,72.8,1387.2,,,,True
+NESCL-079,3,29.88,,14.6,1.84,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,72.8,1387.2,,,,True
+NESCL-079,4,66.84,,17.2,1.754,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,72.8,1387.2,,,,True
+NESCL-080,1,5.17,,8.7,1.437,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,56.3,1563.4,,,,True
+NESCL-080,2,18.39,,10.9,1.378,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,56.3,1563.4,,,,True
+NESCL-080,3,31.6,,11.9,1.352,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,56.3,1563.4,,,,True
+NESCL-080,4,71.15,,14.2,1.29,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,56.3,1563.4,,,,True
+NESCL-081,1,5.22,,8.0,0.975,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,38.6,1723.6,15.0,,,True
+NESCL-081,2,18.19,,10.0,0.932,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,38.6,1723.6,15.0,,,True
+NESCL-081,3,31.22,,11.0,0.911,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,38.6,1723.6,15.0,,,True
+NESCL-081,4,70.1,,13.0,0.868,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,38.6,1723.6,15.0,,,True
+NESCL-082,1,4.5,,8.4,1.007,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,36.7,1665.9,13.0,,,True
+NESCL-082,2,17.33,,9.7,0.978,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,36.7,1665.9,13.0,,,True
+NESCL-082,3,30.12,,11.7,0.935,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,36.7,1665.9,13.0,,,True
+NESCL-082,4,68.42,,13.1,0.904,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,36.7,1665.9,13.0,,,True
+NESCL-083,1,5.12,,17.1,0.936,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,39.8,1598.6,16.0,,,True
+NESCL-083,2,17.86,,18.8,0.896,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,39.8,1598.6,16.0,,,True
+NESCL-083,3,30.64,,19.3,0.884,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,39.8,1598.6,16.0,,,True
+NESCL-083,4,68.85,,22.4,0.812,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,39.8,1598.6,16.0,,,True
+NESCL-084,1,5.41,,23.5,0.749,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,41.8,1656.3,100.0,25,5,True
+NESCL-084,2,18.96,,27.3,0.662,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,41.8,1656.3,100.0,25,5,True
+NESCL-084,3,32.51,,28.4,0.637,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,41.8,1656.3,100.0,25,5,True
+NESCL-084,4,73.02,,32.0,0.554,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,41.8,1656.3,100.0,25,5,True
+NESCL-085,1,5.27,,31.7,0.582,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,44.4,1664.3,100.0,25,5,True
+NESCL-085,2,18.29,,34.2,0.524,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,44.4,1664.3,100.0,25,5,True
+NESCL-085,3,31.12,,35.5,0.494,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,44.4,1664.3,100.0,25,5,True
+NESCL-085,4,70.05,,37.0,0.459,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,44.4,1664.3,100.0,25,5,True
+NESCL-086,1,4.93,,10.6,0.765,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,33.7,1808.5,100.0,25,5,True
+NESCL-086,2,17.0,,11.5,0.747,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,33.7,1808.5,100.0,25,5,True
+NESCL-086,3,29.16,,12.6,0.725,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,33.7,1808.5,100.0,25,5,True
+NESCL-086,4,66.12,,13.4,0.709,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,33.7,1808.5,100.0,25,5,True
+NESCL-087,1,5.03,,13.3,0.667,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,33.0,1846.9,100.0,NP,NP,True
+NESCL-087,2,17.86,,14.7,0.64,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,33.0,1846.9,100.0,NP,NP,True
+NESCL-087,3,43.43,,16.7,0.602,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,33.0,1846.9,100.0,NP,NP,True
+NESCL-087,4,68.56,,17.3,0.59,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,33.0,1846.9,100.0,NP,NP,True
+NESCL-088,1,5.27,,11.8,0.664,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,31.1,1854.9,100.0,25,5,True
+NESCL-088,2,18.77,,12.8,0.646,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,31.1,1854.9,100.0,25,5,True
+NESCL-088,3,32.37,,13.1,0.64,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,31.1,1854.9,100.0,25,5,True
+NESCL-088,4,73.11,,14.4,0.615,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,31.1,1854.9,100.0,25,5,True
+NESCL-089,1,5.12,,12.5,0.832,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,36.4,1739.6,100.0,25,5,True
+NESCL-089,2,17.72,,13.9,0.803,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,36.4,1739.6,100.0,25,5,True
+NESCL-089,3,30.07,,14.6,0.788,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,36.4,1739.6,100.0,25,5,True
+NESCL-089,4,67.7,,15.8,0.763,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,36.4,1739.6,100.0,25,5,True
+NESCL-090,1,1.29,,16.1,11.786,NESCL,NESCL_1976,2,strain-sigma_v,Peat,855.3,940.3,,,,True
+NESCL-090,2,14.6,,42.0,7.839,NESCL,NESCL_1976,2,strain-sigma_v,Peat,855.3,940.3,,,,True
+NESCL-090,3,27.91,,51.7,6.361,NESCL,NESCL_1976,2,strain-sigma_v,Peat,855.3,940.3,,,,True
+NESCL-090,4,67.37,,64.4,4.425,NESCL,NESCL_1976,2,strain-sigma_v,Peat,855.3,940.3,,,,True
+NESCL-091,1,5.22,,43.3,9.727,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1031.3,897.0,,,,True
+NESCL-091,2,18.0,,54.7,7.57,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1031.3,897.0,,,,True
+NESCL-091,3,30.79,,60.3,6.51,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1031.3,897.0,,,,True
+NESCL-091,4,68.85,,66.9,5.262,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1031.3,897.0,,,,True
+NESCL-092,1,5.08,,30.2,12.201,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1063.4,922.7,,,,True
+NESCL-092,2,17.28,,36.4,11.029,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1063.4,922.7,,,,True
+NESCL-092,3,29.59,,41.4,10.083,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1063.4,922.7,,,,True
+NESCL-092,4,66.27,,58.5,6.849,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1063.4,922.7,,,,True
+NESCL-093,1,4.93,,24.3,18.856,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1479.7,903.4,,,,True
+NESCL-093,2,16.95,,41.7,14.292,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1479.7,903.4,,,,True
+NESCL-093,3,29.3,,51.7,11.669,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1479.7,903.4,,,,True
+NESCL-093,4,66.07,,66.2,7.865,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1479.7,903.4,,,,True
+NESCL-094,1,5.31,,47.3,13.125,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1471.3,879.4,,,,True
+NESCL-094,2,18.0,,58.6,10.096,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1471.3,879.4,,,,True
+NESCL-094,3,30.83,,64.0,8.649,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1471.3,879.4,,,,True
+NESCL-094,4,69.04,,72.1,6.478,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1471.3,879.4,,,,True
+NESCL-095,1,5.17,,58.2,15.892,NESCL,NESCL_1976,2,strain-sigma_v,Peat,2221.8,861.8,,,,True
+NESCL-095,2,18.15,,71.9,10.356,NESCL,NESCL_1976,2,strain-sigma_v,Peat,2221.8,861.8,,,,True
+NESCL-095,3,31.12,,77.1,8.254,NESCL,NESCL_1976,2,strain-sigma_v,Peat,2221.8,861.8,,,,True
+NESCL-095,4,70.14,,83.6,5.628,NESCL,NESCL_1976,2,strain-sigma_v,Peat,2221.8,861.8,,,,True
+NESCL-096,1,4.84,,55.3,11.786,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1570.8,876.2,,,,True
+NESCL-096,2,17.14,,60.7,10.241,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1570.8,876.2,,,,True
+NESCL-096,3,29.64,,66.4,8.611,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1570.8,876.2,,,,True
+NESCL-096,4,66.7,,74.7,6.237,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1570.8,876.2,,,,True
+NESCL-097,1,5.46,,25.8,28.266,NESCL,NESCL_1976,2,strain-sigma_v,Peat,2322.0,921.1,,,,True
+NESCL-097,2,17.81,,62.5,13.791,NESCL,NESCL_1976,2,strain-sigma_v,Peat,2322.0,921.1,,,,True
+NESCL-097,3,29.93,,65.5,12.607,NESCL,NESCL_1976,2,strain-sigma_v,Peat,2322.0,921.1,,,,True
+NESCL-097,4,66.89,,70.5,10.635,NESCL,NESCL_1976,2,strain-sigma_v,Peat,2322.0,921.1,,,,True
+NESCL-098,1,5.08,,51.9,3.693,NESCL,NESCL_1976,2,strain-sigma_v,Peat,525.1,961.1,,,,True
+NESCL-098,2,17.76,,58.4,3.058,NESCL,NESCL_1976,2,strain-sigma_v,Peat,525.1,961.1,,,,True
+NESCL-098,3,30.5,,62.6,2.649,NESCL,NESCL_1976,2,strain-sigma_v,Peat,525.1,961.1,,,,True
+NESCL-098,4,69.04,,67.4,2.18,NESCL,NESCL_1976,2,strain-sigma_v,Peat,525.1,961.1,,,,True
+NESCL-099,1,5.03,,19.9,0.913,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,47.9,1653.1,60.0,,,True
+NESCL-099,2,17.38,,21.4,0.878,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,47.9,1653.1,60.0,,,True
+NESCL-099,3,29.88,,22.2,0.858,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,47.9,1653.1,60.0,,,True
+NESCL-099,4,67.08,,23.6,0.825,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,47.9,1653.1,60.0,,,True
+NESCL-100,1,5.31,,19.9,1.079,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,53.2,1576.2,60.0,,,True
+NESCL-100,2,18.19,,21.4,1.04,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,53.2,1576.2,60.0,,,True
+NESCL-100,3,31.12,,22.2,1.019,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,53.2,1576.2,60.0,,,True
+NESCL-100,4,69.62,,23.6,0.983,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,53.2,1576.2,60.0,,,True
+NESCL-101,1,5.08,,16.6,15.96,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1011.8,820.1,,,,True
+NESCL-101,2,17.14,,28.9,13.458,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1011.8,820.1,,,,True
+NESCL-101,3,29.3,,38.2,11.567,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1011.8,820.1,,,,True
+NESCL-101,4,66.17,,57.1,7.724,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1011.8,820.1,,,,True
+NESCL-102,1,4.93,,5.5,7.355,NESCL,NESCL_1976,2,strain-sigma_v,Peat,474.0,973.9,,,,True
+NESCL-102,2,17.28,,11.9,6.789,NESCL,NESCL_1976,2,strain-sigma_v,Peat,474.0,973.9,,,,True
+NESCL-102,3,29.69,,18.9,6.17,NESCL,NESCL_1976,2,strain-sigma_v,Peat,474.0,973.9,,,,True
+NESCL-102,4,66.65,,32.9,4.932,NESCL,NESCL_1976,2,strain-sigma_v,Peat,474.0,973.9,,,,True
+NESCL-103,1,1.24,,29.1,12.032,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1012.9,908.2,,,,True
+NESCL-103,2,2.73,,34.3,11.076,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1012.9,908.2,,,,True
+NESCL-103,3,4.21,,36.5,10.672,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1012.9,908.2,,,,True
+NESCL-103,4,8.71,,41.5,9.753,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1012.9,908.2,,,,True
+NESCL-104,1,5.12,,6.9,25.883,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1586.7,876.2,,,,True
+NESCL-104,2,17.52,,45.2,14.824,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1586.7,876.2,,,,True
+NESCL-104,3,29.73,,53.0,12.571,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1586.7,876.2,,,,True
+NESCL-104,4,67.13,,65.6,8.933,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1586.7,876.2,,,,True
+NESCL-105,1,5.17,,46.8,5.931,NESCL,NESCL_1976,2,strain-sigma_v,Peat,700.0,921.1,,,,True
+NESCL-105,2,18.48,,53.1,5.11,NESCL,NESCL_1976,2,strain-sigma_v,Peat,700.0,921.1,,,,True
+NESCL-105,3,31.65,,56.4,4.68,NESCL,NESCL_1976,2,strain-sigma_v,Peat,700.0,921.1,,,,True
+NESCL-105,4,71.39,,63.0,3.82,NESCL,NESCL_1976,2,strain-sigma_v,Peat,700.0,921.1,,,,True
+NESCL-106,1,5.31,,50.4,4.206,NESCL,NESCL_1976,2,strain-sigma_v,Peat,545.7,922.7,,,,True
+NESCL-106,2,18.39,,56.1,3.608,NESCL,NESCL_1976,2,strain-sigma_v,Peat,545.7,922.7,,,,True
+NESCL-106,3,31.31,,59.0,3.304,NESCL,NESCL_1976,2,strain-sigma_v,Peat,545.7,922.7,,,,True
+NESCL-106,4,70.48,,65.0,2.674,NESCL,NESCL_1976,2,strain-sigma_v,Peat,545.7,922.7,,,,True
+NESCL-107,1,5.17,,43.8,0.938,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,77.5,1374.4,25.0,,,True
+NESCL-107,2,17.91,,45.3,0.886,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,77.5,1374.4,25.0,,,True
+NESCL-107,3,30.64,,45.9,0.865,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,77.5,1374.4,25.0,,,True
+NESCL-107,4,69.04,,46.4,0.848,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,77.5,1374.4,25.0,,,True
+NESCL-108,1,5.27,,24.2,1.613,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,96.5,1521.8,25.0,,,True
+NESCL-108,2,18.0,,39.5,1.086,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,96.5,1521.8,25.0,,,True
+NESCL-108,3,30.88,,40.2,1.062,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,96.5,1521.8,25.0,,,True
+NESCL-108,4,69.43,,41.2,1.027,NESCL,NESCL_1976,2,strain-sigma_v,Coarse-grained,96.5,1521.8,25.0,,,True
+NESCL-109,1,5.22,,47.7,0.81,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,80.0,1388.8,80.0,NP,NP,True
+NESCL-109,2,17.76,,50.5,0.713,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,80.0,1388.8,80.0,NP,NP,True
+NESCL-109,3,30.4,,51.2,0.689,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,80.0,1388.8,80.0,NP,NP,True
+NESCL-109,4,68.18,,53.7,0.602,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,80.0,1388.8,80.0,NP,NP,True
+NESCL-110,1,5.08,,61.6,0.822,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,126.6,1275.1,80.0,NP,NP,True
+NESCL-110,2,17.67,,64.8,0.67,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,126.6,1275.1,80.0,NP,NP,True
+NESCL-110,3,30.36,,66.0,0.613,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,126.6,1275.1,80.0,NP,NP,True
+NESCL-110,4,67.99,,67.3,0.552,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,126.6,1275.1,80.0,NP,NP,True
+NESCL-111,1,5.51,,12.3,0.772,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,34.9,1782.9,96.0,NP,NP,True
+NESCL-111,2,18.82,,13.0,0.758,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,34.9,1782.9,96.0,NP,NP,True
+NESCL-111,3,32.37,,14.3,0.731,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,34.9,1782.9,96.0,NP,NP,True
+NESCL-111,4,72.78,,17.6,0.665,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,34.9,1782.9,96.0,NP,NP,True
+NESCL-112,1,4.93,,7.1,0.854,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,33.6,1787.7,96.0,NP,NP,True
+NESCL-112,2,19.01,,8.0,0.836,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,33.6,1787.7,96.0,NP,NP,True
+NESCL-112,3,32.65,,9.3,0.81,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,33.6,1787.7,96.0,NP,NP,True
+NESCL-112,4,73.21,,9.8,0.8,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,33.6,1787.7,96.0,NP,NP,True
+NESCL-113,1,5.12,,19.0,0.809,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,42.0,1698.0,96.0,NP,NP,True
+NESCL-113,2,17.76,,21.0,0.764,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,42.0,1698.0,96.0,NP,NP,True
+NESCL-113,3,30.5,,22.0,0.742,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,42.0,1698.0,96.0,NP,NP,True
+NESCL-113,4,68.66,,23.0,0.719,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,42.0,1698.0,96.0,NP,NP,True
+NESCL-114,1,5.08,,60.0,0.517,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,96.3,1382.4,96.0,,,True
+NESCL-114,2,18.0,,63.0,0.403,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,96.3,1382.4,96.0,,,True
+NESCL-114,3,30.74,,65.0,0.327,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,96.3,1382.4,96.0,,,True
+NESCL-114,4,69.52,,66.0,0.289,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,96.3,1382.4,96.0,,,True
+NESCL-115,1,5.08,,25.4,0.658,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,42.8,1715.6,96.0,NP,NP,True
+NESCL-115,2,17.81,,27.2,0.618,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,42.8,1715.6,96.0,NP,NP,True
+NESCL-115,3,30.83,,27.9,0.602,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,42.8,1715.6,96.0,NP,NP,True
+NESCL-115,4,69.62,,28.7,0.585,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,42.8,1715.6,96.0,NP,NP,True
+NESCL-116,1,5.22,,18.0,0.607,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,33.3,1816.5,96.0,NP,NP,True
+NESCL-116,2,18.29,,19.0,0.587,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,33.3,1816.5,96.0,NP,NP,True
+NESCL-116,3,31.36,,20.0,0.567,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,33.3,1816.5,96.0,NP,NP,True
+NESCL-116,4,70.62,,21.0,0.548,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,33.3,1816.5,96.0,NP,NP,True
+NESCL-117,1,5.03,,10.2,0.786,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,33.9,1797.3,64.0,NP,NP,True
+NESCL-117,2,17.86,,11.0,0.77,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,33.9,1797.3,64.0,NP,NP,True
+NESCL-117,3,30.64,,11.5,0.76,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,33.9,1797.3,64.0,NP,NP,True
+NESCL-117,4,69.0,,12.0,0.75,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,33.9,1797.3,64.0,NP,NP,True
+NESCL-118,1,5.22,,10.0,0.751,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,30.5,1790.9,64.0,NP,NP,True
+NESCL-118,2,19.3,,11.2,0.728,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,30.5,1790.9,64.0,NP,NP,True
+NESCL-118,3,32.94,,11.8,0.716,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,30.5,1790.9,64.0,NP,NP,True
+NESCL-118,4,74.07,,13.2,0.689,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,30.5,1790.9,64.0,NP,NP,True
+NESCL-119,1,5.03,,37.8,16.793,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1632.0,908.2,,,,True
+NESCL-119,2,17.81,,53.1,12.416,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1632.0,908.2,,,,True
+NESCL-119,3,30.5,,61.5,10.013,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1632.0,908.2,,,,True
+NESCL-119,4,68.61,,73.1,6.695,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1632.0,908.2,,,,True
+NESCL-120,1,5.27,,41.5,20.094,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1914.0,837.8,,,,True
+NESCL-120,2,18.72,,45.5,18.652,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1914.0,837.8,,,,True
+NESCL-120,3,32.08,,46.7,18.219,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1914.0,837.8,,,,True
+NESCL-120,4,72.16,,48.2,17.678,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1914.0,837.8,,,,True
+NESCL-121,1,4.88,,69.1,9.294,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1750.0,833.0,,,,True
+NESCL-121,2,17.43,,74.6,7.462,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1750.0,833.0,,,,True
+NESCL-121,3,30.02,,77.3,6.562,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1750.0,833.0,,,,True
+NESCL-121,4,67.75,,81.7,5.096,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1750.0,833.0,,,,True
+NESCL-122,1,5.22,,31.8,8.789,NESCL,NESCL_1976,2,strain-sigma_v,Peat,766.0,905.0,,,,True
+NESCL-122,2,17.81,,39.4,7.698,NESCL,NESCL_1976,2,strain-sigma_v,Peat,766.0,905.0,,,,True
+NESCL-122,3,30.36,,44.4,6.981,NESCL,NESCL_1976,2,strain-sigma_v,Peat,766.0,905.0,,,,True
+NESCL-122,4,68.13,,54.3,5.56,NESCL,NESCL_1976,2,strain-sigma_v,Peat,766.0,905.0,,,,True
+NESCL-123,1,5.27,,30.4,6.787,NESCL,NESCL_1976,2,strain-sigma_v,Peat,597.8,935.5,,NP,NP,True
+NESCL-123,2,18.39,,37.5,5.993,NESCL,NESCL_1976,2,strain-sigma_v,Peat,597.8,935.5,,NP,NP,True
+NESCL-123,3,31.51,,41.4,5.557,NESCL,NESCL_1976,2,strain-sigma_v,Peat,597.8,935.5,,NP,NP,True
+NESCL-123,4,70.72,,49.9,4.606,NESCL,NESCL_1976,2,strain-sigma_v,Peat,597.8,935.5,,NP,NP,True
+NESCL-124,1,4.64,,49.9,0.781,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,77.2,1331.1,,32.2,3.9,True
+NESCL-124,2,16.14,,53.4,0.656,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,77.2,1331.1,,32.2,3.9,True
+NESCL-124,3,27.67,,55.2,0.592,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,77.2,1331.1,,32.2,3.9,True
+NESCL-124,4,62.58,,57.6,0.507,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,77.2,1331.1,,32.2,3.9,True
+NESCL-125,1,4.55,,6.0,0.752,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,22.2,1750.8,57.0,29,13,True
+NESCL-125,2,17.24,,9.0,0.696,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,22.2,1750.8,57.0,29,13,True
+NESCL-125,3,29.93,,11.0,0.659,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,22.2,1750.8,57.0,29,13,True
+NESCL-125,4,67.94,,15.0,0.584,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,22.2,1750.8,57.0,29,13,True
+NESCL-126,1,5.22,,17.7,11.803,NESCL,NESCL_1976,2,strain-sigma_v,Peat,848.6,914.7,,,,True
+NESCL-126,2,17.86,,30.9,9.749,NESCL,NESCL_1976,2,strain-sigma_v,Peat,848.6,914.7,,,,True
+NESCL-126,3,30.74,,40.7,8.225,NESCL,NESCL_1976,2,strain-sigma_v,Peat,848.6,914.7,,,,True
+NESCL-126,4,43.67,,47.8,7.12,NESCL,NESCL_1976,2,strain-sigma_v,Peat,848.6,914.7,,,,True
+NESCL-126,5,69.43,,55.8,5.876,NESCL,NESCL_1976,2,strain-sigma_v,Peat,848.6,914.7,,,,True
+NESCL-127,1,5.08,,27.4,18.128,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1520.7,922.7,,,,True
+NESCL-127,2,17.76,,46.5,13.096,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1520.7,922.7,,,,True
+NESCL-127,3,30.4,,56.0,10.593,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1520.7,922.7,,,,True
+NESCL-127,4,42.85,,61.6,9.117,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1520.7,922.7,,,,True
+NESCL-127,5,68.09,,68.0,7.431,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1520.7,922.7,,,,True
+NESCL-128,1,1.29,,36.8,12.809,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1244.0,922.7,,,,True
+NESCL-128,2,2.87,,43.9,11.257,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1244.0,922.7,,,,True
+NESCL-128,3,5.94,,48.6,10.23,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1244.0,922.7,,,,True
+NESCL-128,4,12.02,,54.3,8.985,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1244.0,922.7,,,,True
+NESCL-128,5,24.13,,62.0,7.303,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1244.0,922.7,,,,True
+NESCL-128,6,71.44,,77.1,4.003,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1244.0,922.7,,,,True
+NESCL-129,1,4.93,,34.8,10.47,NESCL,NESCL_1976,2,strain-sigma_v,Peat,978.4,919.5,,,,True
+NESCL-129,2,17.48,,45.5,8.588,NESCL,NESCL_1976,2,strain-sigma_v,Peat,978.4,919.5,,,,True
+NESCL-129,3,30.16,,52.2,7.409,NESCL,NESCL_1976,2,strain-sigma_v,Peat,978.4,919.5,,,,True
+NESCL-129,4,67.7,,64.9,5.175,NESCL,NESCL_1976,2,strain-sigma_v,Peat,978.4,919.5,,,,True
+NESCL-130,1,5.31,,48.2,2.124,NESCL,NESCL_1976,2,strain-sigma_v,Peat,305.1,1007.6,,,,True
+NESCL-130,2,18.82,,57.2,1.581,NESCL,NESCL_1976,2,strain-sigma_v,Peat,305.1,1007.6,,,,True
+NESCL-130,3,32.41,,64.9,1.117,NESCL,NESCL_1976,2,strain-sigma_v,Peat,305.1,1007.6,,,,True
+NESCL-130,4,72.87,,69.3,0.851,NESCL,NESCL_1976,2,strain-sigma_v,Peat,305.1,1007.6,,,,True
+NESCL-131,1,5.12,,29.0,0.732,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,47.4,1613.1,65.0,26.2,7.9,True
+NESCL-131,2,17.62,,39.2,0.483,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,47.4,1613.1,65.0,26.2,7.9,True
+NESCL-131,3,30.21,,41.6,0.425,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,47.4,1613.1,65.0,26.2,7.9,True
+NESCL-131,4,67.65,,44.8,0.347,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,47.4,1613.1,65.0,26.2,7.9,True
+NESCL-132,1,5.12,,39.9,0.617,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,58.7,1574.6,65.0,28.5,10.5,True
+NESCL-132,2,18.05,,42.7,0.542,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,58.7,1574.6,65.0,28.5,10.5,True
+NESCL-132,3,30.98,,43.7,0.515,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,58.7,1574.6,65.0,28.5,10.5,True
+NESCL-132,4,69.62,,45.4,0.469,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,58.7,1574.6,65.0,28.5,10.5,True
+NESCL-133,1,4.79,,11.0,0.754,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,29.0,1747.6,65.0,27.5,12,True
+NESCL-133,2,17.14,,18.2,0.612,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,29.0,1747.6,65.0,27.5,12,True
+NESCL-133,3,29.3,,20.6,0.565,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,29.0,1747.6,65.0,27.5,12,True
+NESCL-133,4,66.12,,25.5,0.468,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,29.0,1747.6,65.0,27.5,12,True
+NESCL-134,1,0.38,,42.0,16.801,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1656.8,858.6,,,,True
+NESCL-134,2,2.92,,60.0,11.277,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1656.8,858.6,,,,True
+NESCL-134,3,10.1,,68.0,8.821,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1656.8,858.6,,,,True
+NESCL-134,4,17.33,,71.0,7.901,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1656.8,858.6,,,,True
+NESCL-135,1,2.78,,36.0,6.1,NESCL,NESCL_1976,2,strain-sigma_v,Peat,580.0,919.5,,,,True
+NESCL-135,2,10.34,,47.3,4.846,NESCL,NESCL_1976,2,strain-sigma_v,Peat,580.0,919.5,,,,True
+NESCL-135,3,19.39,,51.7,4.358,NESCL,NESCL_1976,2,strain-sigma_v,Peat,580.0,919.5,,,,True
+NESCL-135,4,39.45,,59.1,3.537,NESCL,NESCL_1976,2,strain-sigma_v,Peat,580.0,919.5,,,,True
+NESCL-136,1,3.02,,27.9,10.869,NESCL,NESCL_1976,2,strain-sigma_v,Peat,909.1,919.5,,,,True
+NESCL-136,2,10.15,,37.4,9.305,NESCL,NESCL_1976,2,strain-sigma_v,Peat,909.1,919.5,,,,True
+NESCL-136,3,19.3,,42.7,8.433,NESCL,NESCL_1976,2,strain-sigma_v,Peat,909.1,919.5,,,,True
+NESCL-136,4,39.41,,50.6,7.132,NESCL,NESCL_1976,2,strain-sigma_v,Peat,909.1,919.5,,,,True
+NESCL-137,1,2.97,,45.5,0.631,NESCL,NESCL_1976,2,strain-sigma_v,Peat,117.6,1090.9,,,,True
+NESCL-137,2,10.25,,51.2,0.46,NESCL,NESCL_1976,2,strain-sigma_v,Peat,117.6,1090.9,,,,True
+NESCL-137,3,19.1,,54.9,0.349,NESCL,NESCL_1976,2,strain-sigma_v,Peat,117.6,1090.9,,,,True
+NESCL-137,4,39.74,,56.7,0.296,NESCL,NESCL_1976,2,strain-sigma_v,Peat,117.6,1090.9,,,,True
+NESCL-138,1,0.34,,38.3,1.871,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,116.6,1243.0,93.0,32.5,12.5,True
+NESCL-138,2,2.97,,41.5,1.722,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,116.6,1243.0,93.0,32.5,12.5,True
+NESCL-138,3,9.96,,46.1,1.508,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,116.6,1243.0,93.0,32.5,12.5,True
+NESCL-138,4,19.15,,48.1,1.415,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,116.6,1243.0,93.0,32.5,12.5,True
+NESCL-138,5,29.4,,50.1,1.322,NESCL,NESCL_1976,2,strain-sigma_v,Fine-grained,116.6,1243.0,93.0,32.5,12.5,True
+NESCL-139,1,0.38,,15.6,22.763,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1577.7,893.8,,,,True
+NESCL-139,2,2.97,,29.0,18.99,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1577.7,893.8,,,,True
+NESCL-139,3,10.2,,40.6,15.724,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1577.7,893.8,,,,True
+NESCL-139,4,19.15,,50.5,12.937,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1577.7,893.8,,,,True
+NESCL-139,5,39.02,,62.4,9.587,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1577.7,893.8,,,,True
+NESCL-139,6,75.27,,72.3,6.799,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1577.7,893.8,,,,True
+NESCL-140,1,0.38,,15.9,15.57,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1097.3,911.5,,,,True
+NESCL-140,2,2.97,,27.8,13.226,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1097.3,911.5,,,,True
+NESCL-140,3,10.34,,36.6,11.492,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1097.3,911.5,,,,True
+NESCL-140,4,19.3,,44.4,9.955,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1097.3,911.5,,,,True
+NESCL-140,5,39.55,,55.6,7.748,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1097.3,911.5,,,,True
+NESCL-141,1,2.92,,34.2,8.398,NESCL,NESCL_1976,2,strain-sigma_v,Peat,760.2,903.4,,,,True
+NESCL-141,2,10.25,,43.0,7.141,NESCL,NESCL_1976,2,strain-sigma_v,Peat,760.2,903.4,,,,True
+NESCL-141,3,19.44,,49.0,6.284,NESCL,NESCL_1976,2,strain-sigma_v,Peat,760.2,903.4,,,,True
+NESCL-141,4,39.45,,53.0,5.713,NESCL,NESCL_1976,2,strain-sigma_v,Peat,760.2,903.4,,,,True
+NESCL-142,1,0.38,,24.3,13.645,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1056.9,897.0,,,,True
+NESCL-142,2,3.06,,37.2,11.149,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1056.9,897.0,,,,True
+NESCL-142,3,11.3,,45.5,9.544,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1056.9,897.0,,,,True
+NESCL-142,4,18.77,,49.7,8.731,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1056.9,897.0,,,,True
+NESCL-142,5,38.93,,58.5,7.029,NESCL,NESCL_1976,2,strain-sigma_v,Peat,1056.9,897.0,,,,True
+NESCL-144,1,2.97,,19.3,11.233,NESCL,NESCL_1976,2,strain-sigma_v,Peat,631.68,724.0,,,,True
+NESCL-144,2,10.39,,25.7,10.263,NESCL,NESCL_1976,2,strain-sigma_v,Peat,631.68,724.0,,,,True
+NESCL-144,3,19.73,,28.8,9.793,NESCL,NESCL_1976,2,strain-sigma_v,Peat,631.68,724.0,,,,True
+NESCL-144,4,40.27,,33.1,9.141,NESCL,NESCL_1976,2,strain-sigma_v,Peat,631.68,724.0,,,,True
+NESCL-145,1,2.82,,31.6,5.643,NESCL,NESCL_1976,2,strain-sigma_v,Peat,499.47,925.9,,,,True
+NESCL-145,2,10.05,,38.4,4.982,NESCL,NESCL_1976,2,strain-sigma_v,Peat,499.47,925.9,,,,True
+NESCL-145,3,18.72,,42.2,4.613,NESCL,NESCL_1976,2,strain-sigma_v,Peat,499.47,925.9,,,,True
+NESCL-145,4,38.88,,47.8,4.07,NESCL,NESCL_1976,2,strain-sigma_v,Peat,499.47,925.9,,,,True
+NESCL-146,1,2.51,,12.5,0.951,NESCL,NESCL_1977a,2,e-sigma_v,,42.2,1702.8,,,,False
+NESCL-146,2,18.43,,22.3,0.732,NESCL,NESCL_1977a,2,e-sigma_v,,42.2,1702.8,,,,False
+NESCL-146,3,40.6,,25.6,0.659,NESCL,NESCL_1977a,2,e-sigma_v,,42.2,1702.8,,,,False
+NESCL-146,4,78.73,,28.9,0.585,NESCL,NESCL_1977a,2,e-sigma_v,,42.2,1702.8,,,,False
+NESCL-148,1,2.57,,6.8,1.144,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,40.8,1683.5,100.0,32,11,False
+NESCL-148,2,21.27,,17.7,0.893,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,40.8,1683.5,100.0,32,11,False
+NESCL-148,3,40.11,,20.1,0.838,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,40.8,1683.5,100.0,32,11,False
+NESCL-148,4,77.75,,22.7,0.778,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,40.8,1683.5,100.0,32,11,False
+NESCL-150,1,2.57,,3.5,0.896,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,34.6,1829.3,99.0,34,14,False
+NESCL-150,2,18.7,,11.3,0.743,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,34.6,1829.3,99.0,34,14,False
+NESCL-150,3,37.54,,13.6,0.697,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,34.6,1829.3,99.0,34,14,False
+NESCL-150,4,76.13,,16.3,0.644,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,34.6,1829.3,99.0,34,14,False
+NESCL-153,1,2.48,,7.4,0.9,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,37.6,1790.9,98.0,32,12,False
+NESCL-153,2,21.01,,13.5,0.774,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,37.6,1790.9,98.0,32,12,False
+NESCL-153,3,39.67,,15.1,0.742,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,37.6,1790.9,98.0,32,12,False
+NESCL-153,4,77.05,,17.0,0.703,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,37.6,1790.9,98.0,32,12,False
+NESCL-154,1,2.53,,15.0,0.933,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,45.0,1702.8,,,,False
+NESCL-154,2,21.31,,19.0,0.842,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,45.0,1702.8,,,,False
+NESCL-154,3,40.09,,20.0,0.819,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,45.0,1702.8,,,,False
+NESCL-154,4,77.38,,21.4,0.787,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,45.0,1702.8,,,,False
+NESCL-155,1,2.57,,12.3,0.92,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,36.6,1665.9,,,,False
+NESCL-155,2,21.27,,21.3,0.723,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,36.6,1665.9,,,,False
+NESCL-155,3,40.08,,23.4,0.677,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,36.6,1665.9,,,,False
+NESCL-155,4,77.93,,25.5,0.631,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,36.6,1665.9,,,,False
+NESCL-156,1,2.53,,9.7,0.962,NESCL,NESCL_1977a,2,e-sigma_v,Coarse-grained,39.2,1710.8,,,,False
+NESCL-156,2,18.3,,17.1,0.801,NESCL,NESCL_1977a,2,e-sigma_v,Coarse-grained,39.2,1710.8,,,,False
+NESCL-156,3,38.54,,20.0,0.738,NESCL,NESCL_1977a,2,e-sigma_v,Coarse-grained,39.2,1710.8,,,,False
+NESCL-156,4,75.84,,23.0,0.673,NESCL,NESCL_1977a,2,e-sigma_v,Coarse-grained,39.2,1710.8,,,,False
+NESCL-157,1,2.48,,10.5,1.098,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,44.3,1643.5,,,,False
+NESCL-157,2,21.01,,22.9,0.807,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,44.3,1643.5,,,,False
+NESCL-157,3,39.67,,25.0,0.758,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,44.3,1643.5,,,,False
+NESCL-157,4,77.04,,27.2,0.707,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,44.3,1643.5,,,,False
+NESCL-159,1,9.3,,47.0,1.784,NESCL,NESCL_1977a,2,e-sigma_v & strain-sigma_v ,Fine-grained,178.9,1417.6,,,,False
+NESCL-159,2,18.52,,48.8,1.69,NESCL,NESCL_1977a,2,e-sigma_v & strain-sigma_v ,Fine-grained,178.9,1417.6,,,,False
+NESCL-159,3,37.21,,50.8,1.584,NESCL,NESCL_1977a,2,e-sigma_v & strain-sigma_v ,Fine-grained,178.9,1417.6,,,,False
+NESCL-159,4,74.78,,52.8,1.479,NESCL,NESCL_1977a,2,e-sigma_v & strain-sigma_v ,Fine-grained,178.9,1417.6,,,,False
+NESCL-160,1,9.43,,41.5,1.666,NESCL,NESCL_1977a,2,e-sigma_v & strain-sigma_v ,Fine-grained,115.7,1263.9,,,,False
+NESCL-160,2,18.63,,63.6,0.659,NESCL,NESCL_1977a,2,e-sigma_v & strain-sigma_v ,Fine-grained,115.7,1263.9,,,,False
+NESCL-160,3,37.4,,65.4,0.577,NESCL,NESCL_1977a,2,e-sigma_v & strain-sigma_v ,Fine-grained,115.7,1263.9,,,,False
+NESCL-160,4,75.0,,67.0,0.504,NESCL,NESCL_1977a,2,e-sigma_v & strain-sigma_v ,Fine-grained,115.7,1263.9,,,,False
+NESCL-161,1,9.31,,11.6,0.862,NESCL,NESCL_1977a,2,e-sigma_v & strain-sigma_v ,Fine-grained,38.5,1755.6,,,,False
+NESCL-161,2,18.52,,14.6,0.799,NESCL,NESCL_1977a,2,e-sigma_v & strain-sigma_v ,Fine-grained,38.5,1755.6,,,,False
+NESCL-161,3,37.33,,18.0,0.727,NESCL,NESCL_1977a,2,e-sigma_v & strain-sigma_v ,Fine-grained,38.5,1755.6,,,,False
+NESCL-161,4,74.91,,21.3,0.658,NESCL,NESCL_1977a,2,e-sigma_v & strain-sigma_v ,Fine-grained,38.5,1755.6,,,,False
+NESCL-162,1,9.32,,6.5,0.813,NESCL,NESCL_1977a,2,e-sigma_v & strain-sigma_v ,Fine-grained,32.0,1818.1,,,,False
+NESCL-162,2,18.5,,8.6,0.772,NESCL,NESCL_1977a,2,e-sigma_v & strain-sigma_v ,Fine-grained,32.0,1818.1,,,,False
+NESCL-162,3,37.35,,11.2,0.721,NESCL,NESCL_1977a,2,e-sigma_v & strain-sigma_v ,Fine-grained,32.0,1818.1,,,,False
+NESCL-162,4,75.17,,13.6,0.675,NESCL,NESCL_1977a,2,e-sigma_v & strain-sigma_v ,Fine-grained,32.0,1818.1,,,,False
+NESCL-163,1,2.68,,0.6,0.793,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,28.0,1895.0,,,,False
+NESCL-163,2,18.8,,3.9,0.733,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,28.0,1895.0,,,,False
+NESCL-163,3,38.1,,6.1,0.693,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,28.0,1895.0,,,,False
+NESCL-163,4,76.71,,8.7,0.647,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,28.0,1895.0,,,,False
+NESCL-164,1,2.57,,0.3,0.811,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,28.5,1888.6,,,,False
+NESCL-164,2,18.11,,4.4,0.737,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,28.5,1888.6,,,,False
+NESCL-164,3,36.94,,6.5,0.699,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,28.5,1888.6,,,,False
+NESCL-164,4,74.58,,9.3,0.648,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,28.5,1888.6,,,,False
+NESCL-165,1,2.6,,3.4,0.953,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,35.9,1848.5,100.0,29,9,False
+NESCL-165,2,19.68,,8.3,0.854,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,35.9,1848.5,100.0,29,9,False
+NESCL-165,3,38.39,,10.2,0.816,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,35.9,1848.5,100.0,29,9,False
+NESCL-165,4,75.67,,12.2,0.775,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,35.9,1848.5,100.0,29,9,False
+NESCL-166,1,2.55,,2.6,0.93,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,33.4,1851.7,100.0,29,9,False
+NESCL-166,2,18.72,,8.4,0.815,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,33.4,1851.7,100.0,29,9,False
+NESCL-166,3,37.95,,11.1,0.761,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,33.4,1851.7,100.0,29,9,False
+NESCL-166,4,76.47,,13.9,0.706,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,33.4,1851.7,100.0,29,9,False
+NESCL-167,1,2.6,,0.6,0.939,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,29.9,1851.7,100.0,47,25,False
+NESCL-167,2,18.23,,6.8,0.818,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,29.9,1851.7,100.0,47,25,False
+NESCL-167,3,36.94,,9.1,0.773,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,29.9,1851.7,100.0,47,25,False
+NESCL-167,4,74.22,,12.2,0.712,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,29.9,1851.7,100.0,47,25,False
+NESCL-168,1,2.55,,29.8,1.434,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,78.5,1416.0,100.0,47,25,False
+NESCL-168,2,18.72,,42.1,1.007,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,78.5,1416.0,100.0,47,25,False
+NESCL-168,3,37.95,,44.9,0.91,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,78.5,1416.0,100.0,47,25,False
+NESCL-168,4,76.47,,47.8,0.81,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,78.5,1416.0,100.0,47,25,False
+NESCL-169,1,9.54,,30.8,1.033,NESCL,NESCL_1977a,2,e-sigma_v & strain-sigma_v ,Fine-grained,62.6,1494.5,,,,False
+NESCL-169,2,18.75,,33.5,0.953,NESCL,NESCL_1977a,2,e-sigma_v & strain-sigma_v ,Fine-grained,62.6,1494.5,,,,False
+NESCL-169,3,37.66,,36.4,0.868,NESCL,NESCL_1977a,2,e-sigma_v & strain-sigma_v ,Fine-grained,62.6,1494.5,,,,False
+NESCL-169,4,75.53,,39.2,0.786,NESCL,NESCL_1977a,2,e-sigma_v & strain-sigma_v ,Fine-grained,62.6,1494.5,,,,False
+NESCL-170,1,9.43,,1.6,0.807,NESCL,NESCL_1977a,2,e-sigma_v & strain-sigma_v ,Fine-grained,29.1,1877.4,,,,False
+NESCL-170,2,18.64,,2.3,0.794,NESCL,NESCL_1977a,2,e-sigma_v & strain-sigma_v ,Fine-grained,29.1,1877.4,,,,False
+NESCL-170,3,37.46,,4.4,0.755,NESCL,NESCL_1977a,2,e-sigma_v & strain-sigma_v ,Fine-grained,29.1,1877.4,,,,False
+NESCL-170,4,75.22,,7.0,0.708,NESCL,NESCL_1977a,2,e-sigma_v & strain-sigma_v ,Fine-grained,29.1,1877.4,,,,False
+NESCL-171,1,9.3,,2.4,1.016,NESCL,NESCL_1977a,2,e-sigma_v & strain-sigma_v ,Fine-grained,32.1,1707.6,,,,False
+NESCL-171,2,18.52,,7.3,0.915,NESCL,NESCL_1977a,2,e-sigma_v & strain-sigma_v ,Fine-grained,32.1,1707.6,,,,False
+NESCL-171,3,37.2,,11.2,0.834,NESCL,NESCL_1977a,2,e-sigma_v & strain-sigma_v ,Fine-grained,32.1,1707.6,,,,False
+NESCL-171,4,74.76,,14.6,0.764,NESCL,NESCL_1977a,2,e-sigma_v & strain-sigma_v ,Fine-grained,32.1,1707.6,,,,False
+NESCL-172,1,9.54,,28.6,0.993,NESCL,NESCL_1977a,2,e-sigma_v & strain-sigma_v ,Fine-grained,54.4,1537.8,,,,False
+NESCL-172,2,18.75,,30.6,0.937,NESCL,NESCL_1977a,2,e-sigma_v & strain-sigma_v ,Fine-grained,54.4,1537.8,,,,False
+NESCL-172,3,37.62,,33.1,0.867,NESCL,NESCL_1977a,2,e-sigma_v & strain-sigma_v ,Fine-grained,54.4,1537.8,,,,False
+NESCL-172,4,75.51,,35.5,0.8,NESCL,NESCL_1977a,2,e-sigma_v & strain-sigma_v ,Fine-grained,54.4,1537.8,,,,False
+NESCL-173,1,2.48,,19.3,1.13,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,55.4,1577.8,99.0,43,21,False
+NESCL-173,2,21.01,,30.1,0.845,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,55.4,1577.8,99.0,43,21,False
+NESCL-173,3,39.67,,32.8,0.774,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,55.4,1577.8,99.0,43,21,False
+NESCL-173,4,77.04,,35.8,0.695,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,55.4,1577.8,99.0,43,21,False
+NESCL-174,1,2.51,,51.3,1.344,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,126.2,1268.7,100.0,46,23,False
+NESCL-174,2,21.34,,61.3,0.863,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,126.2,1268.7,100.0,46,23,False
+NESCL-174,3,40.28,,63.3,0.767,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,126.2,1268.7,100.0,46,23,False
+NESCL-174,4,78.33,,64.8,0.694,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,126.2,1268.7,100.0,46,23,False
+NESCL-175,1,2.55,,37.5,1.166,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,82.6,1422.4,100.0,46,23,False
+NESCL-175,2,18.72,,47.7,0.813,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,82.6,1422.4,100.0,46,23,False
+NESCL-175,3,37.95,,50.3,0.723,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,82.6,1422.4,100.0,46,23,False
+NESCL-175,4,76.61,,52.9,0.633,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,82.6,1422.4,100.0,46,23,False
+NESCL-177,1,2.57,,30.3,1.295,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,75.2,1420.8,98.0,44,21,False
+NESCL-177,2,18.11,,41.7,0.919,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,75.2,1420.8,98.0,44,21,False
+NESCL-177,3,36.94,,45.5,0.794,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,75.2,1420.8,98.0,44,21,False
+NESCL-177,4,74.58,,48.6,0.692,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,75.2,1420.8,98.0,44,21,False
+NESCL-178,1,2.48,,12.5,0.889,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,31.5,1760.4,88.0,26,-2,False
+NESCL-178,2,21.01,,16.8,0.796,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,31.5,1760.4,88.0,26,-2,False
+NESCL-178,3,39.67,,18.4,0.762,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,31.5,1760.4,88.0,26,-2,False
+NESCL-178,4,77.06,,20.8,0.71,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,31.5,1760.4,88.0,26,-2,False
+NESCL-179,1,2.57,,8.4,0.872,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,31.2,1854.9,99.0,51,27,False
+NESCL-179,2,18.11,,11.6,0.807,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,31.2,1854.9,99.0,51,27,False
+NESCL-179,3,36.93,,13.2,0.774,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,31.2,1854.9,99.0,51,27,False
+NESCL-179,4,74.57,,16.0,0.717,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,31.2,1854.9,99.0,51,27,False
+NESCL-183,1,9.53,,0.1,0.817,NESCL,NESCL_1977a,2,e-sigma_v & strain-sigma_v ,Coarse-grained,20.8,1773.2,,,,False
+NESCL-183,2,18.71,,0.6,0.808,NESCL,NESCL_1977a,2,e-sigma_v & strain-sigma_v ,Coarse-grained,20.8,1773.2,,,,False
+NESCL-183,3,37.56,,2.4,0.775,NESCL,NESCL_1977a,2,e-sigma_v & strain-sigma_v ,Coarse-grained,20.8,1773.2,,,,False
+NESCL-183,4,75.42,,5.6,0.717,NESCL,NESCL_1977a,2,e-sigma_v & strain-sigma_v ,Coarse-grained,20.8,1773.2,,,,False
+NESCL-184,1,2.65,,6.4,1.597,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,49.8,1441.7,90.0,,,False
+NESCL-184,2,18.63,,21.2,1.186,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,49.8,1441.7,90.0,,,False
+NESCL-184,3,37.76,,25.8,1.059,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,49.8,1441.7,90.0,,,False
+NESCL-184,4,76.06,,29.9,0.945,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,49.8,1441.7,90.0,,,False
+NESCL-187,1,2.53,,25.8,1.133,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,60.6,1536.2,98.0,43,18,False
+NESCL-187,2,17.84,,35.5,0.854,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,60.6,1536.2,98.0,43,18,False
+NESCL-187,3,36.39,,37.7,0.791,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,60.6,1536.2,98.0,43,18,False
+NESCL-187,4,73.47,,40.0,0.725,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,60.6,1536.2,98.0,43,18,False
+NESCL-188,1,2.54,,13.1,0.867,NESCL,NESCL_1977a,2,e-sigma_v,,40.2,1742.8,,,,False
+NESCL-188,2,18.02,,18.7,0.746,NESCL,NESCL_1977a,2,e-sigma_v,,40.2,1742.8,,,,False
+NESCL-188,3,37.96,,21.3,0.69,NESCL,NESCL_1977a,2,e-sigma_v,,40.2,1742.8,,,,False
+NESCL-188,4,74.69,,23.6,0.641,NESCL,NESCL_1977a,2,e-sigma_v,,40.2,1742.8,,,,False
+NESCL-190,1,2.48,,16.3,1.077,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,48.0,1640.3,100.0,46,21,False
+NESCL-190,2,21.01,,26.5,0.824,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,48.0,1640.3,100.0,46,21,False
+NESCL-190,3,39.67,,29.0,0.762,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,48.0,1640.3,100.0,46,21,False
+NESCL-190,4,77.04,,31.6,0.697,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,48.0,1640.3,100.0,46,21,False
+NESCL-195,1,2.48,,4.5,0.705,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,22.1,1874.2,99.0,38,14,False
+NESCL-195,2,21.01,,8.5,0.633,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,22.1,1874.2,99.0,38,14,False
+NESCL-195,3,39.67,,10.4,0.599,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,22.1,1874.2,99.0,38,14,False
+NESCL-195,4,77.04,,12.6,0.56,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,22.1,1874.2,99.0,38,14,False
+NESCL-196,1,2.55,,6.2,0.852,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,33.7,1842.1,99.0,33,12,False
+NESCL-196,2,18.72,,12.3,0.731,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,33.7,1842.1,99.0,33,12,False
+NESCL-196,3,37.95,,14.7,0.684,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,33.7,1842.1,99.0,33,12,False
+NESCL-196,4,76.47,,17.7,0.625,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,33.7,1842.1,99.0,33,12,False
+NESCL-197,1,2.6,,0.3,0.815,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,25.2,1871.0,99.0,33,12,False
+NESCL-197,2,18.23,,4.0,0.747,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,25.2,1871.0,99.0,33,12,False
+NESCL-197,3,36.64,,6.4,0.704,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,25.2,1871.0,99.0,33,12,False
+NESCL-197,4,73.93,,9.2,0.653,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,25.2,1871.0,99.0,33,12,False
+NESCL-199,1,2.48,,0.5,0.811,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,29.6,1901.4,99.0,40,17,False
+NESCL-199,2,20.27,,6.1,0.709,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,29.6,1901.4,99.0,40,17,False
+NESCL-199,3,38.81,,8.0,0.674,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,29.6,1901.4,99.0,40,17,False
+NESCL-199,4,76.2,,11.0,0.62,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,29.6,1901.4,99.0,40,17,False
+NESCL-200,1,8.67,,3.6,0.819,NESCL,NESCL_1977a,2,e-sigma_v & strain-sigma_v ,Fine-grained,33.1,1883.8,99.0,40,17,False
+NESCL-200,2,17.85,,4.9,0.794,NESCL,NESCL_1977a,2,e-sigma_v & strain-sigma_v ,Fine-grained,33.1,1883.8,99.0,40,17,False
+NESCL-200,3,36.7,,7.1,0.753,NESCL,NESCL_1977a,2,e-sigma_v & strain-sigma_v ,Fine-grained,33.1,1883.8,99.0,40,17,False
+NESCL-200,4,74.56,,9.3,0.711,NESCL,NESCL_1977a,2,e-sigma_v & strain-sigma_v ,Fine-grained,33.1,1883.8,99.0,40,17,False
+NESCL-201,1,2.55,,1.4,0.756,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,26.9,1903.0,99.0,40,17,False
+NESCL-201,2,18.72,,5.6,0.681,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,26.9,1903.0,99.0,40,17,False
+NESCL-201,3,37.95,,7.6,0.645,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,26.9,1903.0,99.0,40,17,False
+NESCL-201,4,76.46,,9.9,0.604,NESCL,NESCL_1977a,2,e-sigma_v,Fine-grained,26.9,1903.0,99.0,40,17,False
+NESCL-202,1,8.76,,1.9,0.807,NESCL,NESCL_1977a,2,e-sigma_v & strain-sigma_v ,Fine-grained,30.3,1888.6,99.0,40,17,False
+NESCL-202,2,17.97,,3.2,0.783,NESCL,NESCL_1977a,2,e-sigma_v & strain-sigma_v ,Fine-grained,30.3,1888.6,99.0,40,17,False
+NESCL-202,3,36.74,,5.4,0.743,NESCL,NESCL_1977a,2,e-sigma_v & strain-sigma_v ,Fine-grained,30.3,1888.6,99.0,40,17,False
+NESCL-202,4,74.4,,7.4,0.706,NESCL,NESCL_1977a,2,e-sigma_v & strain-sigma_v ,Fine-grained,30.3,1888.6,99.0,40,17,False
+NESCL-207,1,2.53,,31.1,2.661,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,138.1,1241.4,96.0,NP,NP,False
+NESCL-207,2,21.31,,39.3,2.225,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,138.1,1241.4,96.0,NP,NP,False
+NESCL-207,3,40.03,,41.7,2.097,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,138.1,1241.4,96.0,NP,NP,False
+NESCL-207,4,75.97,,44.8,1.933,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,138.1,1241.4,96.0,NP,NP,False
+NESCL-208,1,2.49,,36.0,1.065,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,76.8,1473.7,99.0,24,6,False
+NESCL-208,2,20.9,,43.8,0.814,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,76.8,1473.7,99.0,24,6,False
+NESCL-208,3,39.46,,45.3,0.765,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,76.8,1473.7,99.0,24,6,False
+NESCL-208,4,76.53,,46.7,0.72,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,76.8,1473.7,99.0,24,6,False
+NESCL-209,1,2.48,,40.0,1.021,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,82.7,1459.3,99.0,24,6,False
+NESCL-209,2,20.93,,55.0,0.516,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,82.7,1459.3,99.0,24,6,False
+NESCL-209,3,39.59,,56.7,0.458,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,82.7,1459.3,99.0,24,6,False
+NESCL-209,4,76.97,,58.3,0.404,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,82.7,1459.3,99.0,24,6,False
+NESCL-210,1,2.55,,22.7,1.537,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,77.1,1403.2,96.0,NP,NP,False
+NESCL-210,2,18.72,,30.6,1.277,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,77.1,1403.2,96.0,NP,NP,False
+NESCL-210,3,37.95,,32.7,1.208,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,77.1,1403.2,96.0,NP,NP,False
+NESCL-210,4,76.47,,35.4,1.12,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,77.1,1403.2,96.0,NP,NP,False
+NESCL-211,1,2.6,,45.0,1.574,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,128.11,1267.1,93.0,NP,NP,False
+NESCL-211,2,18.23,,53.4,1.181,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,128.11,1267.1,93.0,NP,NP,False
+NESCL-211,3,36.94,,55.5,1.083,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,128.11,1267.1,93.0,NP,NP,False
+NESCL-211,4,74.22,,58.1,0.961,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,128.11,1267.1,93.0,NP,NP,False
+NESCL-212,1,2.63,,18.1,0.74,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,32.6,1747.6,68.0,30,12,False
+NESCL-212,2,18.49,,23.6,0.623,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,32.6,1747.6,68.0,30,12,False
+NESCL-212,3,34.89,,25.8,0.576,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,32.6,1747.6,68.0,30,12,False
+NESCL-212,4,75.32,,28.1,0.528,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,32.6,1747.6,68.0,30,12,False
+NESCL-213,1,2.6,,40.9,0.937,NESCL,NESCL_1977b,2,e-sigma_v,Coarse-grained,72.8,1428.8,49.0,28,10,False
+NESCL-213,2,19.03,,50.8,0.613,NESCL,NESCL_1977b,2,e-sigma_v,Coarse-grained,72.8,1428.8,49.0,28,10,False
+NESCL-213,3,38.6,,53.0,0.54,NESCL,NESCL_1977b,2,e-sigma_v,Coarse-grained,72.8,1428.8,49.0,28,10,False
+NESCL-213,4,77.77,,55.4,0.462,NESCL,NESCL_1977b,2,e-sigma_v,Coarse-grained,72.8,1428.8,49.0,28,10,False
+NESCL-214,1,2.53,,15.5,1.354,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,60.8,1541.0,81.0,38,18,False
+NESCL-214,2,21.31,,26.6,1.045,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,60.8,1541.0,81.0,38,18,False
+NESCL-214,3,40.08,,34.6,0.822,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,60.8,1541.0,81.0,38,18,False
+NESCL-214,4,77.37,,43.6,0.571,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,60.8,1541.0,81.0,38,18,False
+NESCL-216,1,2.57,,6.0,0.854,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,32.8,1797.3,56.0,20,7,False
+NESCL-216,2,21.27,,13.1,0.714,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,32.8,1797.3,56.0,20,7,False
+NESCL-216,3,40.11,,16.0,0.657,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,32.8,1797.3,56.0,20,7,False
+NESCL-216,4,77.75,,19.6,0.586,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,32.8,1797.3,56.0,20,7,False
+NESCL-217,1,2.48,,1.9,0.722,NESCL,NESCL_1977b,2,e-sigma_v,Coarse-grained,23.5,1879.0,38.0,NP,NP,False
+NESCL-217,2,21.01,,3.7,0.69,NESCL,NESCL_1977b,2,e-sigma_v,Coarse-grained,23.5,1879.0,38.0,NP,NP,False
+NESCL-217,3,39.67,,4.4,0.678,NESCL,NESCL_1977b,2,e-sigma_v,Coarse-grained,23.5,1879.0,38.0,NP,NP,False
+NESCL-217,4,77.04,,5.1,0.665,NESCL,NESCL_1977b,2,e-sigma_v,Coarse-grained,23.5,1879.0,38.0,NP,NP,False
+NESCL-218,1,2.6,,4.3,0.567,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,21.8,1986.3,56.0,22,8,False
+NESCL-218,2,18.23,,7.3,0.518,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,21.8,1986.3,56.0,22,8,False
+NESCL-218,3,36.93,,9.0,0.49,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,21.8,1986.3,56.0,22,8,False
+NESCL-218,4,73.74,,10.8,0.46,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,21.8,1986.3,56.0,22,8,False
+NESCL-219,1,2.57,,1.3,0.706,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,25.5,1938.2,77.0,38,19,False
+NESCL-219,2,18.11,,5.7,0.63,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,25.5,1938.2,77.0,38,19,False
+NESCL-219,3,36.94,,8.0,0.591,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,25.5,1938.2,77.0,38,19,False
+NESCL-219,4,74.58,,12.1,0.52,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,25.5,1938.2,77.0,38,19,False
+NESCL-220,1,2.53,,3.4,0.743,NESCL,NESCL_1977b,2,e-sigma_v,Coarse-grained,28.8,1906.2,43.0,NP,NP,False
+NESCL-220,2,21.33,,7.9,0.662,NESCL,NESCL_1977b,2,e-sigma_v,Coarse-grained,28.8,1906.2,43.0,NP,NP,False
+NESCL-220,3,40.11,,10.7,0.611,NESCL,NESCL_1977b,2,e-sigma_v,Coarse-grained,28.8,1906.2,43.0,NP,NP,False
+NESCL-220,4,77.41,,13.5,0.561,NESCL,NESCL_1977b,2,e-sigma_v,Coarse-grained,28.8,1906.2,43.0,NP,NP,False
+NESCL-221,1,2.44,,10.8,0.782,NESCL,NESCL_1977b,2,e-sigma_v,Coarse-grained,31.1,1752.4,46.0,20,7,False
+NESCL-221,2,20.73,,17.6,0.646,NESCL,NESCL_1977b,2,e-sigma_v,Coarse-grained,31.1,1752.4,46.0,20,7,False
+NESCL-221,3,39.13,,20.3,0.592,NESCL,NESCL_1977b,2,e-sigma_v,Coarse-grained,31.1,1752.4,46.0,20,7,False
+NESCL-221,4,75.99,,23.2,0.534,NESCL,NESCL_1977b,2,e-sigma_v,Coarse-grained,31.1,1752.4,46.0,20,7,False
+NESCL-222,1,2.55,,74.9,1.356,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,283.5,1090.9,,,,False
+NESCL-222,2,18.72,,76.6,1.196,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,283.5,1090.9,,,,False
+NESCL-222,3,37.95,,77.3,1.131,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,283.5,1090.9,,,,False
+NESCL-222,4,76.47,,78.4,1.027,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,283.5,1090.9,,,,False
+NESCL-223,1,2.54,,31.2,0.678,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,45.4,1592.2,63.0,30,12,False
+NESCL-223,2,18.64,,39.5,0.475,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,45.4,1592.2,63.0,30,12,False
+NESCL-223,3,37.81,,41.8,0.419,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,45.4,1592.2,63.0,30,12,False
+NESCL-223,4,76.5,,44.1,0.363,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,45.4,1592.2,63.0,30,12,False
+NESCL-224,1,2.44,,41.7,0.84,NESCL,NESCL_1977b,2,e-sigma_v,Coarse-grained,69.7,1435.3,39.0,31,15,False
+NESCL-224,2,20.73,,48.7,0.619,NESCL,NESCL_1977b,2,e-sigma_v,Coarse-grained,69.7,1435.3,39.0,31,15,False
+NESCL-224,3,39.13,,49.9,0.582,NESCL,NESCL_1977b,2,e-sigma_v,Coarse-grained,69.7,1435.3,39.0,31,15,False
+NESCL-224,4,76.0,,51.4,0.534,NESCL,NESCL_1977b,2,e-sigma_v,Coarse-grained,69.7,1435.3,39.0,31,15,False
+NESCL-225,1,2.55,,4.4,0.987,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,36.8,1757.2,66.0,40,22,False
+NESCL-225,2,18.72,,17.1,0.723,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,36.8,1757.2,66.0,40,22,False
+NESCL-225,3,37.95,,21.0,0.642,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,36.8,1757.2,66.0,40,22,False
+NESCL-225,4,76.47,,25.4,0.551,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,36.8,1757.2,66.0,40,22,False
+NESCL-227,1,2.57,,3.4,0.869,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,32.1,1822.9,73.0,36,18,False
+NESCL-227,2,18.11,,10.6,0.73,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,32.1,1822.9,73.0,36,18,False
+NESCL-227,3,36.94,,13.9,0.666,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,32.1,1822.9,73.0,36,18,False
+NESCL-227,4,74.58,,16.9,0.608,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,32.1,1822.9,73.0,36,18,False
+NESCL-228,1,2.6,,42.4,1.074,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,86.9,1385.6,68.0,38,18,False
+NESCL-228,2,18.23,,50.7,0.776,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,86.9,1385.6,68.0,38,18,False
+NESCL-228,3,36.93,,52.7,0.704,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,86.9,1385.6,68.0,38,18,False
+NESCL-228,4,74.41,,54.9,0.624,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,86.9,1385.6,68.0,38,18,False
+NESCL-229,1,2.6,,9.6,1.349,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,52.9,1571.4,82.0,41,23,False
+NESCL-229,2,18.23,,33.9,0.717,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,52.9,1571.4,82.0,41,23,False
+NESCL-229,3,36.93,,36.3,0.655,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,52.9,1571.4,82.0,41,23,False
+NESCL-229,4,74.41,,39.0,0.585,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,52.9,1571.4,82.0,41,23,False
+NESCL-230,1,2.55,,41.9,1.379,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,99.7,1302.3,83.0,39,19,False
+NESCL-230,2,18.75,,51.8,0.973,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,99.7,1302.3,83.0,39,19,False
+NESCL-230,3,37.99,,54.8,0.851,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,99.7,1302.3,83.0,39,19,False
+NESCL-230,4,76.83,,57.6,0.736,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,99.7,1302.3,83.0,39,19,False
+NESCL-232,1,2.56,,0.2,0.663,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,22.2,1957.5,86.0,40,21,False
+NESCL-232,2,18.75,,4.9,0.585,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,22.2,1957.5,86.0,40,21,False
+NESCL-232,3,38.02,,7.4,0.543,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,22.2,1957.5,86.0,40,21,False
+NESCL-232,4,76.95,,10.2,0.497,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,22.2,1957.5,86.0,40,21,False
+NESCL-234,1,2.6,,0.3,0.854,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,28.6,1846.9,92.0,54,29,False
+NESCL-234,2,18.97,,6.2,0.744,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,28.6,1846.9,92.0,54,29,False
+NESCL-234,3,38.53,,9.0,0.692,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,28.6,1846.9,92.0,54,29,False
+NESCL-234,4,78.19,,12.2,0.632,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,28.6,1846.9,92.0,54,29,False
+NESCL-235,1,2.44,,10.4,1.21,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,47.1,1592.2,92.0,54,29,False
+NESCL-235,2,20.73,,23.0,0.899,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,47.1,1592.2,92.0,54,29,False
+NESCL-235,3,39.13,,26.0,0.825,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,47.1,1592.2,92.0,54,29,False
+NESCL-235,4,76.09,,28.4,0.766,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,47.1,1592.2,92.0,54,29,False
+NESCL-236,1,2.48,,25.3,1.375,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,68.4,1414.4,96.0,63,39,False
+NESCL-236,2,21.01,,37.9,0.974,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,68.4,1414.4,96.0,63,39,False
+NESCL-236,3,39.67,,41.7,0.853,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,68.4,1414.4,96.0,63,39,False
+NESCL-236,4,77.07,,44.6,0.761,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,68.4,1414.4,96.0,63,39,False
+NESCL-237,1,2.61,,27.4,1.381,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,69.0,1376.0,96.0,63,39,False
+NESCL-237,2,18.38,,37.2,1.059,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,69.0,1376.0,96.0,63,39,False
+NESCL-237,3,37.01,,41.3,0.925,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,69.0,1376.0,96.0,63,39,False
+NESCL-237,4,75.21,,44.3,0.827,NESCL,NESCL_1977b,2,e-sigma_v,Fine-grained,69.0,1376.0,96.0,63,39,False
+NESCL-241,1,9.43,,2.5,0.675,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,25.0,1943.0,98.0,27,9,False
+NESCL-241,2,18.64,,3.2,0.663,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,25.0,1943.0,98.0,27,9,False
+NESCL-241,3,37.48,,4.0,0.649,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,25.0,1943.0,98.0,27,9,False
+NESCL-241,4,75.26,,5.2,0.628,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,25.0,1943.0,98.0,27,9,False
+NESCL-242,1,9.43,,33.7,1.002,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,55.1,1371.2,98.0,35,16,False
+NESCL-242,2,18.63,,37.2,0.897,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,55.1,1371.2,98.0,35,16,False
+NESCL-242,3,37.46,,40.2,0.806,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,55.1,1371.2,98.0,35,16,False
+NESCL-242,4,75.22,,42.6,0.734,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,55.1,1371.2,98.0,35,16,False
+NESCL-243,1,9.11,,7.8,0.938,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,32.4,1681.9,98.0,35,16,False
+NESCL-243,2,18.32,,11.4,0.862,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,32.4,1681.9,98.0,35,16,False
+NESCL-243,3,36.99,,14.5,0.797,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,32.4,1681.9,98.0,35,16,False
+NESCL-243,4,74.56,,18.0,0.724,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,32.4,1681.9,98.0,35,16,False
+NESCL-244,1,5.13,,16.3,1.092,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,48.0,1581.0,,,,False
+NESCL-244,2,19.3,,22.4,0.94,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,48.0,1581.0,,,,False
+NESCL-244,3,38.19,,24.5,0.887,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,48.0,1581.0,,,,False
+NESCL-245,1,5.0,,19.4,1.252,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,52.7,1459.3,,,,False
+NESCL-245,2,19.3,,29.1,0.981,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,52.7,1459.3,,,,False
+NESCL-245,3,37.5,,31.5,0.914,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,52.7,1459.3,,,,False
+NESCL-245,4,71.37,,33.7,0.852,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,52.7,1459.3,,,,False
+NESCL-247,1,9.43,,0.1,0.707,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,25.1,1954.3,,,,False
+NESCL-247,2,18.63,,0.6,0.699,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,25.1,1954.3,,,,False
+NESCL-247,3,37.46,,1.9,0.677,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,25.1,1954.3,,,,False
+NESCL-247,4,75.22,,3.7,0.646,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,25.1,1954.3,,,,False
+NESCL-252,1,9.72,,1.4,0.734,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,26.5,1920.6,100.0,48,26,False
+NESCL-252,2,19.21,,2.5,0.715,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,26.5,1920.6,100.0,48,26,False
+NESCL-252,3,38.62,,4.0,0.688,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,26.5,1920.6,100.0,48,26,False
+NESCL-252,4,77.58,,5.7,0.658,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,26.5,1920.6,100.0,48,26,False
+NESCL-254,1,10.13,,45.8,0.737,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,58.4,1319.9,98.0,NP,NP,False
+NESCL-254,2,19.06,,46.5,0.714,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,58.4,1319.9,98.0,NP,NP,False
+NESCL-254,3,40.92,,47.4,0.685,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,58.4,1319.9,98.0,NP,NP,False
+NESCL-254,4,77.2,,48.3,0.657,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,58.4,1319.9,98.0,NP,NP,False
+NESCL-255,1,1.44,,7.3,1.425,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,56.6,1598.6,99.0,33,13,False
+NESCL-255,2,10.65,,27.9,0.886,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,56.6,1598.6,99.0,33,13,False
+NESCL-255,3,19.82,,31.4,0.794,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,56.6,1598.6,99.0,33,13,False
+NESCL-255,4,40.23,,33.9,0.729,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,56.6,1598.6,99.0,33,13,False
+NESCL-255,5,74.31,,36.3,0.666,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,56.6,1598.6,99.0,33,13,False
+NESCL-256,1,9.44,,42.8,1.054,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,88.1,1398.4,99.0,33,13,False
+NESCL-256,2,18.64,,48.9,0.835,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,88.1,1398.4,99.0,33,13,False
+NESCL-256,3,37.47,,51.4,0.745,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,88.1,1398.4,99.0,33,13,False
+NESCL-256,4,75.23,,54.4,0.638,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,88.1,1398.4,99.0,33,13,False
+NESCL-257,1,9.83,,1.8,0.929,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,33.2,1810.1,100.0,34,10,False
+NESCL-257,2,19.32,,7.6,0.815,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,33.2,1810.1,100.0,34,10,False
+NESCL-257,3,38.83,,13.4,0.701,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,33.2,1810.1,100.0,34,10,False
+NESCL-257,4,77.88,,15.7,0.656,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,33.2,1810.1,100.0,34,10,False
+NESCL-258,1,9.84,,0.7,0.794,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,27.7,1887.0,100.0,42,20,False
+NESCL-258,2,19.33,,1.7,0.776,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,27.7,1887.0,100.0,42,20,False
+NESCL-258,3,38.85,,5.1,0.715,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,27.7,1887.0,100.0,42,20,False
+NESCL-258,4,77.92,,7.7,0.668,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,27.7,1887.0,100.0,42,20,False
+NESCL-259,1,9.43,,3.4,0.638,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,24.6,1962.3,100.0,27,8,False
+NESCL-259,2,18.63,,4.3,0.622,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,24.6,1962.3,100.0,27,8,False
+NESCL-259,3,37.45,,5.9,0.595,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,24.6,1962.3,100.0,27,8,False
+NESCL-259,4,75.18,,7.6,0.567,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,24.6,1962.3,100.0,27,8,False
+NESCL-260,1,9.31,,3.3,0.656,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,24.5,1941.4,100.0,27,8,False
+NESCL-260,2,18.52,,4.1,0.642,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,24.5,1941.4,100.0,27,8,False
+NESCL-260,3,37.2,,5.7,0.615,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,24.5,1941.4,100.0,27,8,False
+NESCL-260,4,74.75,,7.4,0.586,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,24.5,1941.4,100.0,27,8,False
+NESCL-261,1,9.43,,32.6,0.739,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,52.9,1582.6,73.0,36,19,False
+NESCL-261,2,18.64,,34.6,0.687,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,52.9,1582.6,73.0,36,19,False
+NESCL-261,3,36.83,,37.0,0.625,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,52.9,1582.6,73.0,36,19,False
+NESCL-261,4,74.62,,39.3,0.566,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,52.9,1582.6,73.0,36,19,False
+NESCL-262,1,9.11,,19.0,0.85,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,42.9,1670.7,86.0,35,18,False
+NESCL-262,2,18.33,,22.3,0.774,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,42.9,1670.7,86.0,35,18,False
+NESCL-262,3,37.01,,25.6,0.699,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,42.9,1670.7,86.0,35,18,False
+NESCL-262,4,74.57,,28.6,0.631,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,42.9,1670.7,86.0,35,18,False
+NESCL-263,1,9.01,,9.5,0.721,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,29.4,1816.5,,,,False
+NESCL-263,2,17.69,,11.3,0.687,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,29.4,1816.5,,,,False
+NESCL-263,3,35.55,,13.7,0.641,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,29.4,1816.5,,,,False
+NESCL-263,4,71.3,,16.3,0.592,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,29.4,1816.5,,,,False
+NESCL-264,1,9.43,,50.1,0.816,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,67.5,1228.6,,,,False
+NESCL-264,2,18.63,,52.6,0.725,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,67.5,1228.6,,,,False
+NESCL-264,3,37.45,,54.5,0.656,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,67.5,1228.6,,,,False
+NESCL-264,4,75.21,,56.5,0.583,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,67.5,1228.6,,,,False
+NESCL-265,1,9.03,,2.2,0.732,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,20.5,1816.5,82.0,33,17,False
+NESCL-265,2,17.97,,5.0,0.683,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,20.5,1816.5,82.0,33,17,False
+NESCL-265,3,36.1,,8.6,0.619,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,20.5,1816.5,82.0,33,17,False
+NESCL-265,4,72.54,,12.8,0.544,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,20.5,1816.5,82.0,33,17,False
+NESCL-268,1,9.3,,0.6,0.425,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,12.0,2085.6,55.0,26,13,False
+NESCL-268,2,18.49,,1.0,0.419,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,12.0,2085.6,55.0,26,13,False
+NESCL-268,3,37.19,,2.4,0.399,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,12.0,2085.6,55.0,26,13,False
+NESCL-268,4,74.65,,4.4,0.371,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,12.0,2085.6,55.0,26,13,False
+NESCL-269,1,5.07,,10.7,0.943,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,42.8,1706.0,97.0,65,40,False
+NESCL-269,2,19.2,,13.6,0.88,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,42.8,1706.0,97.0,65,40,False
+NESCL-269,3,38.11,,15.7,0.835,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,42.8,1706.0,97.0,65,40,False
+NESCL-269,4,75.89,,19.5,0.752,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,42.8,1706.0,97.0,65,40,False
+NESCL-270,1,1.55,,11.2,1.278,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,52.0,1593.8,100.0,58,34,False
+NESCL-270,2,3.02,,13.0,1.232,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,52.0,1593.8,100.0,58,34,False
+NESCL-270,3,9.29,,17.2,1.124,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,52.0,1593.8,100.0,58,34,False
+NESCL-270,4,18.43,,19.7,1.06,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,52.0,1593.8,100.0,58,34,False
+NESCL-270,5,46.35,,24.2,0.945,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,52.0,1593.8,100.0,58,34,False
+NESCL-270,6,96.31,,27.7,0.855,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,52.0,1593.8,100.0,58,34,False
+NESCL-271,1,4.99,,12.8,1.186,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,54.5,1654.7,100.0,58,34,False
+NESCL-271,2,18.91,,15.5,1.118,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,54.5,1654.7,100.0,58,34,False
+NESCL-271,3,39.01,,18.5,1.043,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,54.5,1654.7,100.0,58,34,False
+NESCL-271,4,76.22,,23.0,0.93,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,54.5,1654.7,100.0,58,34,False
+NESCL-273,1,4.9,,0.4,0.717,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,21.7,1906.2,60.0,38,19,False
+NESCL-273,2,20.38,,3.5,0.663,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,21.7,1906.2,60.0,38,19,False
+NESCL-273,3,39.13,,5.3,0.632,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,21.7,1906.2,60.0,38,19,False
+NESCL-273,4,76.67,,7.2,0.6,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,21.7,1906.2,60.0,38,19,False
+NESCL-274,1,5.07,,0.5,0.93,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,30.3,1773.2,97.0,67,37,False
+NESCL-274,2,18.98,,1.8,0.905,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,30.3,1773.2,97.0,67,37,False
+NESCL-274,3,39.15,,3.9,0.864,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,30.3,1773.2,97.0,67,37,False
+NESCL-274,4,76.49,,7.0,0.804,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,30.3,1773.2,97.0,67,37,False
+NESCL-276,1,4.9,,5.8,0.871,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,34.8,1778.0,100.0,38,10,False
+NESCL-276,2,20.38,,9.1,0.806,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,34.8,1778.0,100.0,38,10,False
+NESCL-276,3,39.13,,11.9,0.75,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,34.8,1778.0,100.0,38,10,False
+NESCL-276,4,76.67,,15.6,0.676,NESCL,NESCL_1977c,2,e-sigma_v & strain-sigma_v ,Fine-grained,34.8,1778.0,100.0,38,10,False

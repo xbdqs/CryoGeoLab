@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "name": "section_pressure",
+  "engine": "hydrothermal2d",
+  "grid": {
+    "width": 0.12,
+    "height": 0.12,
+    "nx": 4,
+    "nz": 12
+  },
+  "materials": {
+    "default": {}
+  },
+  "initial": {
+    "T_C": 0.5,
+    "head_m": -1,
+    "head_gradient_z": -1
+  },
+  "dt_s": 60,
+  "stages": [
+    {
+      "until_s": 1200,
+      "heat": {
+        "top": {
+          "kind": "temperature",
+          "value": -2
+        },
+        "bottom": {
+          "kind": "temperature",
+          "value": 0.5
+        }
+      }
+    },
+    {
+      "until_s": 3600,
+      "heat": {
+        "top": {
+          "kind": "temperature",
+          "value": 3
+        },
+        "bottom": {
+          "kind": "temperature",
+          "value": 0.5
+        }
+      }
+    }
+  ],
+  "soil": {
+    "ks": 2e-06,
+    "impedance": 5.0
+  }
+}
